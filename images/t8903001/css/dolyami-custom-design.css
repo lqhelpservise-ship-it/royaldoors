@@ -1,0 +1,269 @@
+/**
+ * КАСТОМНЫЙ ДИЗАЙН КНОПОК DOLYAMI
+ * Применяет стили: белый фон + черная рамка (как у Т-Банка)
+ */
+
+/* ============================================
+   ОСНОВНЫЕ СТИЛИ КОНТЕЙНЕРА
+   ============================================ */
+
+.dolyame-widget,
+[data-dolyame] {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* ============================================
+   СТИЛИЗАЦИЯ КНОПКИ DOLYAMI
+   ============================================ */
+
+/* Основной контейнер виджета */
+#dolyame-button-container,
+.dolyame-widget iframe,
+.dolyame-button,
+[id^="dolyame-button-"] {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* Стилизация кнопки Dolyami */
+.dolyame-widget button,
+.dolyame-widget .dolyame-btn,
+.dolyame-widget a[class*="button"],
+.dolyame-button,
+[data-dolyame] button,
+[data-dolyame] .dolyame-btn,
+[data-dolyame] a[class*="button"],
+.dolyame-custom-button {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    border: 2px solid #333333 !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+    padding: 12px 16px !important;
+    color: #333333 !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+}
+
+/* Hover эффект */
+.dolyame-widget button:hover,
+.dolyame-widget .dolyame-btn:hover,
+.dolyame-widget a[class*="button"]:hover,
+.dolyame-button:hover,
+.dolyame-custom-button:hover {
+    background: #F5F5F5 !important;
+    background-color: #F5F5F5 !important;
+    border-color: #333333 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+    transform: translateY(-1px);
+}
+
+/* Active эффект (нажатие) */
+.dolyame-widget button:active,
+.dolyame-widget .dolyame-btn:active,
+.dolyame-widget a[class*="button"]:active,
+.dolyame-button:active,
+.dolyame-custom-button:active {
+    background: #E8E8E8 !important;
+    background-color: #E8E8E8 !important;
+    border-color: #333333 !important;
+    transform: scale(0.98);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1) !important;
+}
+
+/* ============================================
+   СТИЛИЗАЦИЯ ТЕКСТА ВНУТРИ КНОПКИ
+   ============================================ */
+
+/* Основной текст кнопки */
+.dolyame-widget button span,
+.dolyame-widget .dolyame-btn span,
+.dolyame-widget button .text,
+.dolyame-widget .dolyame-btn .text {
+    color: #333333 !important;
+    font-weight: 500 !important;
+}
+
+/* Подтекст кнопки (ежемесячный платеж) */
+.dolyame-widget button small,
+.dolyame-widget .dolyame-btn small,
+.dolyame-widget button .subtext,
+.dolyame-widget .dolyame-btn .subtext {
+    color: #666666 !important;
+    font-size: 13px !important;
+}
+
+/* Логотип Dolyami */
+.dolyame-widget img,
+.dolyame-widget svg {
+    max-width: 32px !important;
+    max-height: 32px !important;
+    margin-right: 8px !important;
+}
+
+/* ============================================
+   УНИФИКАЦИЯ С КНОПКОЙ Т-БАНКА
+   ============================================ */
+
+/* Одинаковый стиль для обеих кнопок */
+.dolyame-widget,
+tinkoff-create-button {
+    margin-top: 12px !important;
+    margin-bottom: 12px !important;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .dolyame-widget button,
+    .dolyame-widget .dolyame-btn,
+    .dolyame-button {
+        padding: 10px 14px !important;
+        font-size: 14px !important;
+    }
+    
+    .dolyame-widget button small,
+    .dolyame-widget .dolyame-btn small,
+    .dolyame-widget button .subtext {
+        font-size: 12px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .dolyame-widget button,
+    .dolyame-widget .dolyame-btn,
+    .dolyame-button {
+        padding: 8px 12px !important;
+        font-size: 13px !important;
+    }
+}
+
+/* ============================================
+   IFRAME СТИЛИ (если виджет использует iframe)
+   ============================================ */
+
+.dolyame-widget iframe {
+    border: none !important;
+    min-height: 50px !important;
+}
+
+/* ============================================
+   РАСПОЛОЖЕНИЕ НА СТРАНИЦЕ
+   ============================================ */
+
+/* Контейнер кнопок рассрочки */
+.installment-buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+/* Две кнопки рядом (опционально для десктопа) */
+@media (min-width: 769px) {
+    .installment-buttons-container--horizontal {
+        flex-direction: row;
+        gap: 16px;
+    }
+    
+    .installment-buttons-container--horizontal > * {
+        flex: 1;
+    }
+}
+
+/* ============================================
+   СОСТОЯНИЯ ЗАГРУЗКИ
+   ============================================ */
+
+/* Индикатор загрузки виджета */
+.dolyame-widget.loading::before {
+    content: "Загрузка...";
+    display: block;
+    text-align: center;
+    padding: 12px;
+    color: #999;
+    font-size: 14px;
+}
+
+/* Скрытие при загрузке */
+.dolyame-widget.loading > * {
+    display: none;
+}
+
+/* ============================================
+   СКРЫТИЕ ЛИШНИХ ЭЛЕМЕНТОВ
+   ============================================ */
+
+/* Скрываем дополнительные банеры или промо */
+.dolyame-widget .promo-banner,
+.dolyame-widget .additional-info:not(.payment-info) {
+    display: none !important;
+}
+
+/* ============================================
+   СПЕЦИФИЧНЫЕ СТИЛИ ДЛЯ КОРЗИНЫ
+   ============================================ */
+
+#dolyame-cart-button {
+    width: 100%;
+}
+
+/* ============================================
+   СПЕЦИФИЧНЫЕ СТИЛИ ДЛЯ СТРАНИЦЫ ТОВАРА
+   ============================================ */
+
+[id^="dolyame-button-"] {
+    width: 100%;
+}
+
+/* ============================================
+   АНИМАЦИИ
+   ============================================ */
+
+.dolyame-widget {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+.dolyame-widget button:focus,
+.dolyame-widget .dolyame-btn:focus,
+.dolyame-button:focus {
+    outline: 2px solid #333333 !important;
+    outline-offset: 2px !important;
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    .dolyame-widget {
+        display: none !important;
+    }
+}
+

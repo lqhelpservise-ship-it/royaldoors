@@ -1,0 +1,259 @@
+/* ==========================================
+   CUBE 3D ЭФФЕКТ - ДОПОЛНИТЕЛЬНЫЕ СТИЛИ
+   ========================================== */
+
+/* УБИРАЕМ ВСЮ СИНЮЮ РАМКУ - ЧИСТЫЙ СЛАЙДЕР */
+.avm-slidebox--container {
+	position: relative;
+	padding: 0 !important;
+	background: transparent !important;
+	border-radius: 0 !important;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2) !important;
+	/* ПРИНУДИТЕЛЬНО ЗАДАЕМ ОДИНАКОВЫЕ РАЗМЕРЫ */
+	margin-bottom: 25px !important;
+	max-width: 1200px !important;
+	margin-left: auto !important;
+	margin-right: auto !important;
+	width: 100% !important;
+}
+
+/* WRAPPER - УБИРАЕМ ВСЕ ОТСТУПЫ */
+.avm-slidebox--container .wrapper {
+	padding: 0 !important;
+	margin: 0 !important;
+	max-width: none !important;
+	width: 100% !important;
+	box-sizing: border-box !important;
+}
+
+/* УБИРАЕМ АНИМИРОВАННЫЙ ГРАДИЕНТ ПОЛНОСТЬЮ */
+.avm-slidebox--container::before {
+	display: none !important;
+}
+
+@keyframes gradientShift {
+	0% { background-position: 0% 50%; }
+	50% { background-position: 100% 50%; }
+	100% { background-position: 0% 50%; }
+}
+
+/* АНИМИРОВАННЫЙ СИНИЙ ГРАДИЕНТ */
+@keyframes blueGradientShift {
+	0% { 
+		background: linear-gradient(135deg, #4A90E2 0%, #74B9FF 50%, #A8D8FF 100%);
+	}
+	33% { 
+		background: linear-gradient(135deg, #74B9FF 0%, #A8D8FF 50%, #4A90E2 100%);
+	}
+	66% { 
+		background: linear-gradient(135deg, #A8D8FF 0%, #4A90E2 50%, #74B9FF 100%);
+	}
+	100% { 
+		background: linear-gradient(135deg, #4A90E2 0%, #74B9FF 50%, #A8D8FF 100%);
+	}
+}
+
+/* CUBE 3D СЛАЙДЕР - БЕЗ ЛИШНЕГО ФОНА */
+.avm-slidebox--container .swiper.rd-cube-swiper {
+	border-radius: 8px !important;
+	overflow: hidden !important;
+	background: transparent !important;
+	width: 100% !important;
+	height: auto !important;
+	position: relative;
+	z-index: 1;
+	box-shadow: 0 8px 25px rgba(74, 144, 226, 0.4) !important;
+}
+
+/* СЛАЙДЫ БЕЗ ЛИШНЕГО ФОНА */
+.avm-slidebox--container .swiper-slide {
+	background: transparent !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	height: auto !important;
+}
+
+/* ЭФФЕКТЫ ДЛЯ ИЗОБРАЖЕНИЙ - ТОЧНОЕ СООТВЕТСТВИЕ РАЗМЕРУ */
+.avm-slidebox--container .swiper-slide img {
+	width: 100% !important;
+	height: 100% !important;
+	
+	/* ТОЧНОЕ ЗАПОЛНЕНИЕ БЕЗ ОБРЕЗКИ ДЛЯ 1200x400 */
+	object-fit: fill !important;
+	object-position: center !important;
+	
+	/* МАКСИМАЛЬНОЕ КАЧЕСТВО - ОТКЛЮЧАЕМ ВСЕ СГЛАЖИВАНИЯ */
+	image-rendering: auto !important;
+	image-rendering: high-quality !important;
+	image-rendering: -webkit-optimize-contrast !important;
+	-ms-interpolation-mode: bicubic !important;
+	
+	/* ИДЕАЛЬНАЯ ЧЕТКОСТЬ */
+	-webkit-backface-visibility: hidden !important;
+	backface-visibility: hidden !important;
+	-webkit-transform: translateZ(0) translate3d(0,0,0) !important;
+	transform: translateZ(0) translate3d(0,0,0) !important;
+	
+	/* УБИРАЕМ ЛЮБЫЕ ФИЛЬТРЫ ИСКАЖАЮЩИЕ КАЧЕСТВО */
+	filter: none !important;
+	-webkit-filter: none !important;
+	
+	/* ОТКЛЮЧАЕМ СГЛАЖИВАНИЕ ШРИФТОВ НА ИЗОБРАЖЕНИИ */
+	-webkit-font-smoothing: subpixel-antialiased !important;
+	-moz-osx-font-smoothing: auto !important;
+	
+	/* ПЛАВНЫЕ ПЕРЕХОДЫ ТОЛЬКО ДЛЯ ТРАНСФОРМАЦИИ */
+	transition: transform 0.6s ease !important;
+	
+	/* ПРОИЗВОДИТЕЛЬНОСТЬ */
+	will-change: transform !important;
+	
+	/* ПРИНУДИТЕЛЬНО ВЫСОКОЕ КАЧЕСТВО */
+	image-orientation: from-image !important;
+}
+
+.avm-slidebox--container .swiper-slide:hover img {
+	transform: scale(1.05) !important;
+	/* УБИРАЕМ ФИЛЬТРЫ И ПРИ ХОВЕРЕ - ТОЛЬКО КАЧЕСТВО */
+	filter: none !important;
+}
+
+/* КРАСИВЫЕ НАВИГАЦИОННЫЕ СТРЕЛКИ */
+.swiper-button-next,
+.swiper-button-prev {
+	width: 50px !important;
+	height: 50px !important;
+	background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 100%) !important;
+	border-radius: 50% !important;
+	backdrop-filter: blur(10px) !important;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+	transition: all 0.3s ease !important;
+	border: 1px solid rgba(255,255,255,0.3) !important;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+	transform: scale(1.1) !important;
+	background: linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.9) 100%) !important;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25) !important;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+	font-size: 16px !important;
+	font-weight: bold !important;
+	color: #333 !important;
+	text-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;
+}
+
+.swiper-button-next {
+	right: 15px !important;
+}
+
+.swiper-button-prev {
+	left: 15px !important;
+}
+
+/* КРАСИВАЯ ПАГИНАЦИЯ */
+.swiper-pagination {
+	bottom: 15px !important;
+	left: 50% !important;
+	transform: translateX(-50%) !important;
+	width: auto !important;
+	background: rgba(0, 0, 0, 0.4) !important;
+	padding: 8px 16px !important;
+	border-radius: 20px !important;
+	backdrop-filter: blur(10px) !important;
+}
+
+.swiper-pagination-bullet {
+	width: 10px !important;
+	height: 10px !important;
+	background: rgba(255, 255, 255, 0.6) !important;
+	border-radius: 50% !important;
+	transition: all 0.3s ease !important;
+	margin: 0 4px !important;
+	border: 1px solid transparent !important;
+}
+
+.swiper-pagination-bullet-active {
+	background: #fff !important;
+	transform: scale(1.4) !important;
+	border-color: rgba(255, 255, 255, 0.5) !important;
+	box-shadow: 0 3px 8px rgba(255, 255, 255, 0.4) !important;
+}
+
+/* ПРОГРЕСС БАР АВТОПРОИГРЫВАНИЯ - СИНИЙ */
+.swiper-progress-bar {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	height: 4px;
+	background: linear-gradient(90deg, #74B9FF 0%, #4A90E2 50%, #A8D8FF 100%);
+	transform-origin: left;
+	z-index: 10;
+	border-radius: 0 4px 4px 0;
+	box-shadow: 0 2px 8px rgba(74, 144, 226, 0.6);
+}
+
+/* АДАПТИВНОСТЬ - ОДИНАКОВЫЕ РАЗМЕРЫ */
+@media (max-width: 1200px) {
+	.avm-slidebox--container {
+		max-width: 95% !important;
+	}
+}
+
+@media (max-width: 768px) {
+	.avm-slidebox--container {
+		border-radius: 12px !important;
+		margin-left: 10px !important;
+		margin-right: 10px !important;
+		max-width: calc(100% - 20px) !important;
+	}
+	
+	.avm-slidebox--container .wrapper {
+		padding: 0 !important;
+	}
+	
+	.avm-slidebox--container .swiper.rd-cube-swiper {
+		height: 300px !important; /* Пропорция 3:1 для мобильных */
+		aspect-ratio: 3/1 !important;
+	}
+	
+	.swiper-button-next,
+	.swiper-button-prev {
+		width: 40px !important;
+		height: 40px !important;
+	}
+	
+	.swiper-button-next::after,
+	.swiper-button-prev::after {
+		font-size: 14px !important;
+	}
+	
+	.swiper-button-next {
+		right: 10px !important;
+	}
+	
+	.swiper-button-prev {
+		left: 10px !important;
+	}
+}
+
+@media (max-width: 480px) {
+	.avm-slidebox--container {
+		margin-left: 5px !important;
+		margin-right: 5px !important;
+		max-width: calc(100% - 10px) !important;
+	}
+	
+	.avm-slidebox--container .wrapper {
+		padding: 0 !important;
+	}
+	
+	.avm-slidebox--container .swiper.rd-cube-swiper {
+		height: 200px !important; /* Пропорция 3:1 для маленьких экранов */
+		aspect-ratio: 3/1 !important;
+	}
+}

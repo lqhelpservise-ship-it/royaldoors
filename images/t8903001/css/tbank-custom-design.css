@@ -1,0 +1,142 @@
+/**
+ * КАСТОМНЫЙ ДИЗАЙН КНОПКИ Т-БАНК
+ * Применяет стили из Figma: белый фон + черная рамка
+ */
+
+/* ============================================
+   ОСНОВНЫЕ СТИЛИ КНОПКИ
+   ============================================ */
+
+/* Контейнер кнопки */
+.tbank-button-container,
+.tbank-custom-button-container {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Сама кнопка Т-Банка - переопределяем стили через !important */
+tinkoff-create-button {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* ============================================
+   СТИЛИЗАЦИЯ ЧЕРЕЗ CSS КЛАССЫ Т-БАНКА
+   Эти классы могут отличаться в зависимости от версии
+   Проверьте через DevTools (F12) точные классы на вашем сайте
+   ============================================ */
+
+/* Основная кнопка - БЕЛЫЙ ФОН + ЧЕРНАЯ РАМКА */
+.tid-4PNRE-button-primary,
+.tid-button-primary,
+[class*="tid-"][class*="-button-primary"],
+.tinkoff-button,
+.t-button {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    border: 2px solid #000000 !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+    padding: 12px 16px !important;
+}
+
+/* Hover состояние */
+.tid-4PNRE-button-primary:hover,
+.tid-button-primary:hover,
+[class*="tid-"][class*="-button-primary"]:hover,
+.tinkoff-button:hover,
+.t-button:hover {
+    background: #f5f5f5 !important;
+    background-color: #f5f5f5 !important;
+    border-color: #000000 !important;
+    box-shadow: none !important;
+}
+
+/* Активное состояние (нажатие) */
+.tid-4PNRE-button-primary:active,
+.tid-button-primary:active,
+[class*="tid-"][class*="-button-primary"]:active,
+.tinkoff-button:active,
+.t-button:active {
+    background: #e8e8e8 !important;
+    background-color: #e8e8e8 !important;
+    border-color: #000000 !important;
+    transform: scale(0.98);
+}
+
+/* ============================================
+   СТИЛИЗАЦИЯ ВНУТРЕННИХ ЭЛЕМЕНТОВ
+   ============================================ */
+
+/* Текст кнопки */
+.tid-4PNRE-button-primary span,
+.tid-button-primary span,
+[class*="tid-"][class*="-button-primary"] span {
+    color: #333333 !important;
+    font-weight: 500 !important;
+}
+
+/* Подтекст кнопки */
+.tid-4PNRE-button-primary small,
+.tid-button-primary small,
+[class*="tid-"][class*="-button-primary"] small {
+    color: #666666 !important;
+    font-size: 13px !important;
+}
+
+/* ============================================
+   СКРЫВАЕМ ЛИШНИЕ ЛОГОТИПЫ БАНКОВ
+   (оставляем только Т-Банк)
+   ============================================ */
+
+/* Скрываем дополнительные банки */
+.partner-banks,
+.banks-list,
+.more-banks,
+.additional-banks,
+.bank-counter,
+[class*="partner"],
+[class*="banks"]:not([class*="tbank"]):not([class*="tinkoff"]) {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+
+/* Скрываем все логотипы кроме первого (Т-Банк) */
+.bank-logo:not(:first-child),
+.logo:not(:first-child),
+img[alt*="bank"]:not([alt*="Тинькофф"]):not([alt*="Т-Банк"]):not([alt*="tbank"]) {
+    display: none !important;
+}
+
+/* ============================================
+   АДАПТИВНОСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    .tbank-button-container,
+    .tbank-custom-button-container {
+        margin-top: 10px;
+    }
+    
+    .tid-4PNRE-button-primary,
+    .tid-button-primary,
+    [class*="tid-"][class*="-button-primary"] {
+        padding: 10px 14px !important;
+        font-size: 14px !important;
+    }
+}
+
+/* ============================================
+   АНИМАЦИИ
+   ============================================ */
+
+.tid-4PNRE-button-primary,
+.tid-button-primary,
+[class*="tid-"][class*="-button-primary"],
+.tinkoff-button,
+.t-button {
+    transition: all 0.2s ease !important;
+}
+

@@ -1,0 +1,44 @@
+/* ЧИСТЫЙ CUBE SWIPER */
+.avm-slidebox--container {
+	margin-bottom: 25px;
+	max-width: 1200px;
+	margin: 0 auto;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+	overflow: hidden;
+}
+
+.avm-slidebox--container .wrapper {
+	padding: 0;
+	max-width: none;
+	width: 100%;
+}
+
+.avm-slidebox--container .swiper.rd-cube-swiper {
+	width: 100%;
+	height: 400px;
+}
+
+.avm-slidebox--container .swiper-slide {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.avm-slidebox--container .swiper-slide img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+}
+
+/* Навигация */
+.swiper-button-next,
+.swiper-button-prev {
+	color: white;
+}
+
+/* Пагинация */
+.swiper-pagination-bullet-active {
+	background: white;
+}

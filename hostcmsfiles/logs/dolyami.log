@@ -1,0 +1,14 @@
+[2025-10-16 16:43:37] INFO INFO: {
+    "message": "Webhook: Получен запрос",
+    "context": {
+        "ip": "91.194.227.137",
+        "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/104.0.5112.79 Safari\/537.36"
+    }
+}
+[2025-10-16 16:43:37] ERROR ERROR: {
+    "message": "Webhook: Невалидная подпись",
+    "context": {
+        "signature": "",
+        "payload": ""
+    }
+}

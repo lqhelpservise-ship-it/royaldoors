@@ -1,0 +1,116 @@
+
+/* ==========================================================================
+   Color Settings
+   ========================================================================== */
+.color-panel {
+  position: fixed;
+  top: 18vh;
+  right: -225px;
+  z-index: 10;
+  -webkit-transition: all 500ms ease-in-out;
+  transition: all 500ms ease-in-out;
+}
+
+.color-panel--open {
+  right: 0;
+}
+
+.color-panel__button {
+  position: absolute;
+  top: 0;
+  left: -68px;
+  width: 68px;
+  padding: 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #fff;
+  background-color: #f55555;
+  border: none;
+  cursor: pointer;
+}
+
+.color-panel__button::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 49px;
+  margin: 0 auto 6px;
+  background: url("/images/t8903001/css/colors/img/color-panel-btn-icon.png") no-repeat 0 0;
+}
+
+.color-panel__button:focus {
+  outline: none;
+}
+
+.color-panel__box {
+  width: 225px;
+  max-height: 79vh;
+  padding: 17px;
+  border-width: 2px 0 2px 2px;
+  border-style: solid;
+  border-color: #f55555;
+  background-color: #fff;
+  overflow-y: auto;
+}
+
+.color-panel__color-list {
+  margin: 0 0 17px 0;
+}
+
+.color-list {
+  list-style: none;
+  padding: 0;
+}
+
+.color-list__item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+a.color-list__item { color: #222; }
+
+.color-list__item:first-child {
+  padding-top: 0;
+}
+
+.color-list__item:last-child {
+  padding-bottom: 0;
+}
+
+.color-list__item:not(.color-list__item--current):hover .color-list__icon {
+  border-color: #ffafaf;
+}
+
+.color-list__icon {
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  margin-right: 14px;
+  border: 3px solid #ccd2d5;
+}
+
+.color-list__item--current .color-list__icon {
+  border-color: #f55555;
+}
+
+.color-list__txt {
+  font-size: 15px;
+}
+
+.color-list__item--current .color-list__txt {
+  font-weight: 700;
+}
+
+.color-panel__info {
+  margin: 0;
+  font-size: 12px;
+  color: #999;
+}

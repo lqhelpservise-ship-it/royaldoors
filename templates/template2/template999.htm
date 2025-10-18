@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<title><?php Core_Page::instance()->showTitle()?></title>
+	<meta name="description" content="<?php Core_Page::instance()->showDescription()?>" />
+	<meta name="keywords" content="<?php Core_Page::instance()->showKeywords()?>" />
+	<meta name="yandex-verification" content="606328c5c4a0e114" />
+	
+	<!--<link rel="stylesheet" href="/__site/royaldoors.shop/css/font-days.css"/>-->
+	<link rel="stylesheet" href="/images/t8903001/css/normalize.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/slick.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/jquery.arcticmodal-0.3.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/jquery.nice-number.min.css"/>
+
+	<?php
+		//СТИЛИ ASMP
+		if (Core::moduleIsActive('asmp_filter')){
+			Core_Page::instance()
+				->css('/hostcmsfiles/asmp_filter/css/tooltipster.css')
+				->css('/hostcmsfiles/asmp_filter/css/ion.rangeSlider.min.css')
+				->css('/hostcmsfiles/asmp_filter/css/jquery.mCustomScrollbar.min.css')
+				->css('/hostcmsfiles/asmp_filter/css/filters737357698.css');
+		}
+	?>
+
+	<?php
+		//ПОДКЛЮЧЕНИЕ CSS
+		Core_Page::instance()->showCss();
+	?>
+	
+	<link rel="stylesheet" href="/images/t8903001/css/media.css"/>
+	
+	<!--Font Awesome-->
+	<!--<link rel="stylesheet" href="/__site/__common/fonts/font-awesome/font-awesome.min.css?v=100"/>-->
+	
+	<!--OWL-->
+	<link rel="stylesheet" href="/__site/__common/owl/owl.transitions.css"/>
+	<link rel="stylesheet" href="/__site/__common/owl/owl.carousel.css"/>
+	
+	
+	<?php
+		//AVM:: CUBE 3D Swiper слайдер (ЗАМЕНЯЕТ Slidebox)
+		if(CURRENT_STRUCTURE_ID == 5){
+			?>
+			<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+			<style>
+			/* ==========================================
+			   CUBE 3D ЭФФЕКТ С ГРАДИЕНТНОЙ РАМКОЙ
+			   ========================================== */
+			
+			.avm-slidebox--container {
+				margin-bottom: 25px;
+				max-width: 1200px;
+				margin: 0 auto 25px auto;
+				position: relative;
+				padding: 8px;
+				background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+				border-radius: 16px;
+				box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+				overflow: hidden;
+			}
+			
+			.avm-slidebox--container::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				right: 0;
+				bottom: 0;
+				background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4);
+				background-size: 400% 400%;
+				animation: gradientShift 8s ease infinite;
+				z-index: -1;
+				border-radius: 16px;
+			}
+			
+			@keyframes gradientShift {
+				0% { background-position: 0% 50%; }
+				50% { background-position: 100% 50%; }
+				100% { background-position: 0% 50%; }
+			}
+			
+			.avm-slidebox--container .wrapper {
+				padding: 0;
+				max-width: none;
+				width: 100%;
+				position: relative;
+			}
+			
+			.avm-slidebox--container .swiper.rd-cube-swiper {
+				width: 100%;
+				height: 35vh;
+				min-height: 280px;
+				max-height: 420px;
+				border-radius: 12px;
+				overflow: hidden;
+				background: #000;
+			}
+			
+			/* CUBE 3D СЛАЙДЫ */
+			.avm-slidebox--container .swiper-slide {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				position: relative;
+				overflow: hidden;
+			}
+			
+			.avm-slidebox--container .swiper-slide img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				object-position: center;
+				transition: transform 0.6s ease, filter 0.6s ease;
+				filter: brightness(0.9) contrast(1.1);
+			}
+			
+			/* HOVER ЭФФЕКТЫ */
+			.avm-slidebox--container .swiper-slide:hover img {
+				transform: scale(1.05);
+				filter: brightness(1) contrast(1.2);
+			}
+			
+			/* КРАСИВЫЕ НАВИГАЦИОННЫЕ СТРЕЛКИ */
+			.swiper-button-next,
+			.swiper-button-prev {
+				width: 50px !important;
+				height: 50px !important;
+				background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 100%) !important;
+				border-radius: 50% !important;
+				backdrop-filter: blur(10px) !important;
+				box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+				transition: all 0.3s ease !important;
+				border: 1px solid rgba(255,255,255,0.3) !important;
+			}
+			
+			.swiper-button-next:hover,
+			.swiper-button-prev:hover {
+				transform: scale(1.1) !important;
+				background: linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.9) 100%) !important;
+				box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25) !important;
+			}
+			
+			.swiper-button-next::after,
+			.swiper-button-prev::after {
+				font-size: 16px !important;
+				font-weight: bold !important;
+				color: #333 !important;
+				text-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;
+			}
+			
+			.swiper-button-next {
+				right: 15px !important;
+			}
+			
+			.swiper-button-prev {
+				left: 15px !important;
+			}
+			
+			/* КРАСИВАЯ ПАГИНАЦИЯ */
+			.swiper-pagination {
+				bottom: 15px !important;
+				left: 50% !important;
+				transform: translateX(-50%) !important;
+				width: auto !important;
+				background: rgba(0, 0, 0, 0.4) !important;
+				padding: 8px 16px !important;
+				border-radius: 20px !important;
+				backdrop-filter: blur(10px) !important;
+			}
+			
+			.swiper-pagination-bullet {
+				width: 10px !important;
+				height: 10px !important;
+				background: rgba(255, 255, 255, 0.6) !important;
+				border-radius: 50% !important;
+				transition: all 0.3s ease !important;
+				margin: 0 4px !important;
+				border: 1px solid transparent !important;
+			}
+			
+			.swiper-pagination-bullet-active {
+				background: #fff !important;
+				transform: scale(1.4) !important;
+				border-color: rgba(255, 255, 255, 0.5) !important;
+				box-shadow: 0 3px 8px rgba(255, 255, 255, 0.4) !important;
+			}
+			
+			/* ПРОГРЕСС БАР АВТОПРОИГРЫВАНИЯ */
+			.swiper-progress-bar {
+				position: absolute;
+				bottom: 0;
+				left: 0;
+				height: 3px;
+				background: linear-gradient(90deg, #667eea, #764ba2);
+				transform-origin: left;
+				z-index: 10;
+				border-radius: 0 2px 2px 0;
+			}
+			
+			/* АДАПТИВНЫЕ РАЗМЕРЫ */
+			@media (max-width: 1200px) {
+				.avm-slidebox--container {
+					max-width: 95%;
+					margin-left: auto;
+					margin-right: auto;
+				}
+			}
+			
+			@media (max-width: 768px) {
+				.avm-slidebox--container {
+					max-width: 100%;
+					margin-left: 10px;
+					margin-right: 10px;
+					border-radius: 12px;
+					padding: 6px;
+				}
+				
+				.avm-slidebox--container .swiper.rd-cube-swiper {
+					height: 25vh;
+					min-height: 200px;
+					max-height: 300px;
+				}
+				
+				.swiper-button-next,
+				.swiper-button-prev {
+					width: 40px !important;
+					height: 40px !important;
+				}
+				
+				.swiper-button-next::after,
+				.swiper-button-prev::after {
+					font-size: 14px !important;
+				}
+				
+				.swiper-button-next {
+					right: 10px !important;
+				}
+				
+				.swiper-button-prev {
+					left: 10px !important;
+				}
+			}
+			
+			@media (max-width: 480px) {
+				.avm-slidebox--container {
+					margin-left: 5px;
+					margin-right: 5px;
+				}
+				
+				.avm-slidebox--container .swiper.rd-cube-swiper {
+					height: 30vh;
+					min-height: 180px;
+					max-height: 250px;
+				}
+			}
+			</style>
+			<?php
+		}
+	?>
+	
+	<!--AVM:: Дополнительные стили сайта-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-styles.css?v=373"/>
+	<!--AVM:: Корректировочные стили-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-correcting-styles.css?v=209"/>
+	<!--AVM:: Стили для главной страницы-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-index-page.css?v=260"/>
+	
+	<!-- jQuery -->
+	<script src="/images/t8903001/js/jquery-3.4.1.min.js"></script>
+	<!-- jQuery Nice Number -->
+	<script src="/images/t8903001/js/jquery.nice-number.min.js"></script>
+	
+	<!--OWL-->
+	<script src="/__site/__common/owl/owl.carousel.min.js"></script>
+	
+	<!--AVM:: Дополнительные скрипты сайта-->
+	<script src="/images/t8903001/js/avm-scripts.js?v=245"></script>
+	
+	<?php
+		//СКРИПТЫ ASMP
+		if (Core::moduleIsActive('asmp_filter')){
+			Core_Page::instance()
+				->js('/hostcmsfiles/asmp_filter/js/jquery.tooltipster.min.js')
+				->js('/hostcmsfiles/asmp_filter/js/ion.rangeSlider.min.js')
+				->js('/hostcmsfiles/asmp_filter/js/jquery.mCustomScrollbar.concat.min.js')
+				->js('/hostcmsfiles/asmp_filter/js/filters333494282.js');
+		}
+	?>
+	
+	<!--Google ReCaptcha v2-->
+	<script src="https://www.google.com/recaptcha/api.js"></script>
+	
+	<link rel="stylesheet" href="/__site/royaldoors.shop/css/avm-content-wide-correcting-styles.css?v=172"/>
+</head>
+
+<body>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(89606932, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true,
+        ecommerce:"dataLayer"
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/89606932" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+
+<!-- Helpful: детальная (прогресс + оглавление) -->
+<script src="/images/t8903001/js/helpful-detail.js?v=1.0.3" defer></script>
+<!-- /Yandex.Metrika counter -->
+
+<script>
+var myMobile = {
+    Android: function() {
+        return navigator.userAgent.match(/Android/i);
+    },
+    BlackBerry: function() {
+        return navigator.userAgent.match(/BlackBerry/i);
+    },
+    iOS: function() {
+        return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+    },
+    Opera: function() {
+        return navigator.userAgent.match(/Opera Mini/i);
+    },
+    Windows: function() {
+        return navigator.userAgent.match(/IEMobile/i);
+    },
+    any: function() {
+        return (myMobile.Android() || myMobile.BlackBerry() || myMobile.iOS() || myMobile.Opera() || myMobile.Windows());
+    }
+};
+
+if (myMobile.any()) {
+    document.addEventListener("DOMContentLoaded", function() {
+        document.querySelectorAll('.index-wrapper, .stock').forEach(function(el) {
+            el.style.display = "none";
+        });
+    });
+}
+</script>
+
+<header class="main-header">
+	<div class="container">
+		<div class="main-header__top">
+			<a href="/" class="main-header__logo logo" title="УниверМаг">
+				<img class="logo__img" src="/images/t8903001/img/logo.png" width="230" height="50" alt="УниверМаг"/>
+			</a>
+			<div class="main-header__user-box">
+				<div class="main-header__search search">
+					<form class="search__form" action="/search/" method="GET">
+						<label class="visually-hidden" for="s">Поиск</label>
+						<input class="search__field" id="s" type="text" name="text" placeholder="Поиск по товарам">
+						<button class="search__button">
+							<span class="visually-hidden">Поиск</span>
+						</button>
+					</form>
+				</div>
+				<ul class="main-header__user user">
+					<li class="user__item">
+						<p class="user__item-text">
+							<a href="tel:84951907045">8 (495) 190 - 70 - 45</a><br>
+							<a data-fancybox data-type="ajax" data-src="/s/ajax_callback_form/" href="javascript:;">Обратный звонок</a>
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<nav class="main-header__nav">
+			<button class="main-header__hamburger" type="button" title="Главное меню">
+				<span>Меню</span>
+			</button>
+			<button class="main-header__menu-close main-header__menu-close--on-overlay" type="button" aria-label="Закрыть меню"></button>
+
+			<div class="main-header__menu">
+				<div class="main-header__mobile-logo">
+					<a class="logo" title="УниверМаг">
+						<img class="logo__img" src="/images/t8903001/img/logo.png" width="230" height="50" alt="УниверМаг">
+					</a>
+					<button class="main-header__menu-close main-header__menu-close--on-menu" type="button" aria-label="Закрыть меню"></button>
+				</div>
+				<ul class="main-nav">
+					<li class="main-nav__item<?php echo (CURRENT_STRUCTURE_ID == 5) ? ' main-nav__item--current' : ''?>">
+						<p class="main-nav__link-box">
+							<a href="/" class="main-nav__link">Главная</a>
+						</p>
+					</li>
+					<li class="main-nav__item<?php echo (CURRENT_STRUCTURE_ID == 26) ? ' main-nav__item--current' : ''?>">
+						<p class="main-nav__link-box">
+							<a href="/shop/dveri/" class="main-nav__link">Входные двери</a>
+						</p>
+					</li>
+					<li class="main-nav__item<?php echo (CURRENT_STRUCTURE_ID == 25) ? ' main-nav__item--current' : ''?>">
+						<p class="main-nav__link-box">
+							<a href="/shop/77/" class="main-nav__link">Межкомнатные двери</a>
+						</p>
+					</li>
+					<li class="main-nav__item<?php echo (CURRENT_STRUCTURE_ID == 27) ? ' main-nav__item--current' : ''?>">
+						<p class="main-nav__link-box">
+							<a href="/shop/85/" class="main-nav__link">Фурнитура</a>
+						</p>
+					</li>
+					<li class="main-nav__item<?php echo (CURRENT_STRUCTURE_ID == 29) ? ' main-nav__item--current' : ''?>">
+						<p class="main-nav__link-box">
+							<a href="/helpful/" class="main-nav__link">Полезная информация</a>
+						</p>
+					</li>
+					<li class="main-nav__item<?php echo (CURRENT_STRUCTURE_ID == 28) ? ' main-nav__item--current' : ''?>">
+						<p class="main-nav__link-box">
+							<a href="/rassrochka/" class="main-nav__link">Рассрочка</a>
+						</p>
+					</li>
+					<li class="main-nav__item<?php echo (CURRENT_STRUCTURE_ID == 30) ? ' main-nav__item--current' : ''?>">
+						<p class="main-nav__link-box">
+							<a href="/besplatnyj-zamer/" class="main-nav__link">Заказать бесплатный замер </a>
+						</p>
+					</li>
+				</ul>
+			</div>
+
+			<ul class="header-actions">
+				<li class="header-actions__item header-actions__item--favorites avm-little-favorite" id="little-favorite">
+					<a class="header-actions__link" href="/shop/favorite/">
+						<div class="header-actions__icon-box">
+							<div class="avm-favorite-btn--container avm-favorite-header">
+								<img class="avm-image avm-image-default" src="/__site/royaldoors.shop/images/favorite_icon_header_default.png" alt="избранное" />
+								<img class="avm-image avm-image-hover" src="/__site/royaldoors.shop/images/favorite_icon_header_hover.png" alt="избранное" />
+							</div>
+							<span class="header-actions__counter">0</span>
+						</div>
+						<p class="visually-hidden">Избранное</p>
+					</a>
+				</li>
+				<li class="header-actions__item header-actions__item--basket" id="little_cart">
+					<a class="header-actions__link" href="/shop/cart/">
+						<p class="header-actions__icon-box">
+							<svg xmlns="http://www.w3.org/2000/svg" class="header-actions__icon" aria-hidden="true" width="32px" height="30px" viewBox="0 0 446.9 420.6" fill="#010101">
+								<path d="M444.3 80.2c-2.6-3.7-6.7-5.9-11.1-6.1l-277.3-12c-8-.3-14.6 5.8-14.9 13.7-.3 7.9 5.8 14.6 13.7 14.9l258.4 11.1-50.8 158.5H136.2L95.4 38c-.9-4.9-4.2-8.9-8.9-10.8L19.6 1C12.2-1.9 3.9 1.7 1 9.1c-2.9 7.4.7 15.7 8.1 18.6l59.5 23.4 41.6 226.3c1.3 6.8 7.2 11.7 14.1 11.7h6.9l-15.7 43.7c-1.3 3.7-.8 7.7 1.5 10.9 2.2 3.2 5.9 5.1 9.8 5.1h11c-6.8 7.6-11 17.6-11 28.7 0 23.7 19.3 43 43 43s43-19.3 43-43c0-11-4.2-21.1-11-28.7h93.8c-6.8 7.6-11 17.6-11 28.7 0 23.7 19.3 43 43 43s43-19.3 43-43c0-11-4.2-21.1-11-28.7H373c6.6 0 11.9-5.3 11.9-11.9 0-6.6-5.3-11.9-11.9-11.9H143.7l12.9-35.8h216.2c6.2 0 11.8-4 13.7-10l59.7-186.4c1.3-4.3.6-8.9-1.9-12.6zM169.7 396.7c-10.5 0-19.1-8.6-19.1-19.1s8.6-19.1 19.1-19.1 19.1 8.6 19.1 19.1-8.6 19.1-19.1 19.1zm157.7 0c-10.5 0-19.1-8.6-19.1-19.1s8.6-19.1 19.1-19.1 19.1 8.6 19.1 19.1-8.6 19.1-19.1 19.1z"></path>
+							</svg>
+							<span class="header-actions__counter">0</span>
+						</p>
+						<p class="header-actions__text">Корзина</p>
+					</a>
+				</li>
+			</ul>
+			<div class="drawer-backdrop"></div>
+		</nav>
+	</div>
+</header>
+
+<div class="page avm-page-center-content">
+	<div class="container">
+		<?php
+		//Главная страница
+		if(CURRENT_STRUCTURE_ID == 5){
+			?>
+			<!--ПРЕИМУЩЕСТВА:: НАЧАЛО-->
+			<div class="advantages avm-company-advantages--wrapper">
+				<ul class="avm-company-advantages avm-company-advantages--slider">
+					<?php 
+					$Informationsystem_Controller_Show = new Informationsystem_Controller_Show(
+						Core_Entity::factory('Informationsystem', 1)
+					);
+					
+					$Informationsystem_Controller_Show
+						->xsl(Core_Entity::factory('Xsl')->getByName('АвтоЗаполнениеПреимуществ'))
+						->groupsMode('none')
+						->group(FALSE)
+						->itemsProperties(TRUE)
+						->limit(100);
+					
+					$Informationsystem_Controller_Show
+						->show();
+					?>
+				</ul>
+			</div>
+			<!--ПРЕИМУЩЕСТВА:: ОКОНЧАНИЕ-->
+			
+			<?php 
+			//CUBE 3D Swiper слайдер (ЗАМЕНЯЕТ старый Slidebox)
+			$Informationsystem_Controller_Show = new Informationsystem_Controller_Show(
+				Core_Entity::factory('Informationsystem', 4)
+			);
+			
+			$Informationsystem_Controller_Show
+				->xsl(Core_Entity::factory('Xsl')->getByName('avmБаннерНаГлавной'))
+				->groupsMode('none')
+				->group(FALSE)
+				->itemsProperties(TRUE)
+				->limit(100);
+			
+			$Informationsystem_Controller_Show
+				->show();
+			?>
+			
+			<?php
+		}
+		?>
+		<?php Core_Html_Entity::factory('Structure', CURRENT_STRUCTURE_ID)->showXmlStructure()?>
+	</div>
+</div>
+
+<footer class="main-footer">
+	<div class="main-footer__top">
+		<div class="container">
+			<div class="main-footer__logo-box">
+				<a class="main-footer__logo logo" title="УниверМаг">
+					<img class="logo__img" src="/images/t8903001/img/logo.png" width="230" height="50" alt="УниверМаг">
+				</a>
+				<p class="main-footer__copyright main-footer__copyright--desktop">© 2005-2025, «Royaldoors» </p>
+				<a class="main-footer__agreement main-footer__agreement--desktop" href="/politics/">Договор публичной оферты </a>
+			</div>
+
+			<ul class="main-footer__nav">
+				<li>
+					<a href="/">Главная</a>
+				</li>
+				<li>
+					<a href="/shop/dveri/">Входные двери</a>
+				</li>
+				<li>
+					<a href="/shop/77/">Межкомнатные двери</a>
+				</li>
+				<li>
+					<a href="/shop/85/">Фурнитура</a>
+				</li>
+				<li>
+					<a href="/helpful/">Полезная информация</a>
+				</li>
+				<li>
+					<a href="/rassrochka/">Рассрочка</a>
+				</li>
+				<li>
+					<a href="/besplatnyj-zamer/">Заказать бесплатный замер </a>
+				</li>
+			</ul>
+
+			<ul class="main-footer__user user user--footer">
+				<li class="user__item">
+					<p class="user__item-text">
+						<a href="tel:84951907045">8 (495) 190 - 70 - 45</a><br>
+						г.Москва <br>
+						Походный проезд, 4<br>
+						<a href="znvygb:vasb@eblnyqbbef.fubc">vasb@eblnyqbbef.fubc</a><script>function hostcmsEmail(c){return c.replace(/[a-zA-Z]/g, function(c){return String.fromCharCode((c <= "Z" ? 90 : 122) >= (c = c.charCodeAt(0) + 13) ? c : c-26);})}var o = document.currentScript.previousElementSibling; o.href = hostcmsEmail(o.href); o.innerHTML = hostcmsEmail(o.innerHTML);</script>
+					</p>
+				</li>
+			</ul>
+
+			<p class="main-footer__copyright main-footer__copyright--mobile">© 2005-2023, «Royaldoors» </p>
+			<a class="main-footer__agreement main-footer__agreement--mobile" href="/politics/">Договор публичной оферты</a>
+		</div>
+	</div>
+</footer>
+
+<!-- jQuery UI -->
+<script src="/images/t8903001/js/jquery-ui.min.js"></script>
+
+<!-- Slick Slider -->
+<script src="/images/t8903001/js/slick.js"></script>
+
+<!-- Arctic Modal -->
+<script src="/images/t8903001/js/jquery.arcticmodal-0.3.min.js"></script>
+
+<!-- Masked Input -->
+<script src="/images/t8903001/js/jquery.maskedinput.min.js"></script>
+
+<!-- Basic Init -->
+<script src="/images/t8903001/js/basic-init.js"></script>
+
+<!-- Fancybox -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+
+<?php
+//AVM:: CUBE 3D Swiper (ЗАМЕНЯЕТ Slicebox)
+if(CURRENT_STRUCTURE_ID == 5){
+	?>
+	<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+	<script>
+	// CUBE 3D SWIPER С ЭФФЕКТАМИ
+	document.addEventListener('DOMContentLoaded', function() {
+		setTimeout(function() {
+			if (window.Swiper && document.querySelector('.rd-cube-swiper')) {
+				try {
+					// Создаем прогресс-бар
+					const progressBar = document.createElement('div');
+					progressBar.className = 'swiper-progress-bar';
+					document.querySelector('.rd-cube-swiper').appendChild(progressBar);
+					
+					const swiper = new Swiper('.rd-cube-swiper', {
+						// Основные настройки
+						effect: 'cube',
+						speed: 700,
+						autoplay: {
+							delay: 5000,
+							disableOnInteraction: false,
+							pauseOnMouseEnter: true,
+						},
+						loop: true,
+						slidesPerView: 1,
+						spaceBetween: 0,
+						
+						// Cube эффект
+						cubeEffect: {
+							shadow: true,
+							slideShadows: true,
+							shadowOffset: 20,
+							shadowScale: 0.94
+						},
+						
+						// Навигация
+						navigation: {
+							nextEl: '.swiper-button-next',
+							prevEl: '.swiper-button-prev',
+						},
+						
+						// Пагинация
+						pagination: {
+							el: '.swiper-pagination',
+							clickable: true,
+							dynamicBullets: true,
+						},
+						
+						// Адаптивные настройки
+						breakpoints: {
+							320: {
+								effect: 'slide',
+								cubeEffect: {
+									shadow: false,
+									slideShadows: false,
+								}
+							},
+							768: {
+								effect: 'cube',
+								cubeEffect: {
+									shadow: true,
+									slideShadows: true,
+									shadowOffset: 15,
+									shadowScale: 0.95
+								}
+							},
+							1024: {
+								effect: 'cube',
+								cubeEffect: {
+									shadow: true,
+									slideShadows: true,
+									shadowOffset: 20,
+									shadowScale: 0.94
+								}
+							}
+						},
+						
+						// События
+						on: {
+							init: function() {
+								console.log('🎯 CUBE 3D Swiper запущен!');
+							},
+							
+							slideChange: function() {
+								// Анимация прогресс-бара
+								progressBar.style.transform = 'scaleX(0)';
+								progressBar.style.transition = 'none';
+								
+								setTimeout(() => {
+									progressBar.style.transition = 'transform 5s linear';
+									progressBar.style.transform = 'scaleX(1)';
+								}, 100);
+							},
+							
+							autoplayTimeLeft: function(s, time, progress) {
+								// Обновляем прогресс-бар
+								progressBar.style.transform = `scaleX(${1 - progress})`;
+							}
+						}
+					});
+					
+					// Клавиатурное управление
+					document.addEventListener('keydown', function(e) {
+						if (e.key === 'ArrowLeft') {
+							swiper.slidePrev();
+						} else if (e.key === 'ArrowRight') {
+							swiper.slideNext();
+						} else if (e.key === ' ') {
+							e.preventDefault();
+							if (swiper.autoplay.running) {
+								swiper.autoplay.stop();
+							} else {
+								swiper.autoplay.start();
+							}
+						}
+					});
+					
+					console.log('✨ CUBE 3D эффекты активированы!');
+					
+				} catch (error) {
+					console.log('❌ Ошибка CUBE 3D:', error);
+					// Fallback к простому слайдеру
+					const fallbackSwiper = new Swiper('.rd-cube-swiper', {
+						effect: 'slide',
+						speed: 500,
+						autoplay: {
+							delay: 5000,
+						},
+						loop: true,
+						navigation: {
+							nextEl: '.swiper-button-next',
+							prevEl: '.swiper-button-prev',
+						},
+						pagination: {
+							el: '.swiper-pagination',
+							clickable: true,
+						}
+					});
+				}
+			} else {
+				console.log('⚠️ Swiper или элемент не найден');
+			}
+		}, 1000);
+	});
+	</script>
+	<script type="text/javascript" src="/images/t8903001/js/avm-index-page.js?v=112"></script>
+	<?php
+}
+?>
+
+</body>
+</html>

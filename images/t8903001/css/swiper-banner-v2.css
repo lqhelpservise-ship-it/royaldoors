@@ -1,0 +1,185 @@
+/* ========================================
+   SWIPER BANNER V2 - СОВРЕМЕННЫЙ СЛАЙДЕР
+   ======================================== */
+
+/* Основной контейнер баннера */
+.avm-slidebox--container {
+    margin-bottom: 25px;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* Обертка внутри контейнера */
+.avm-slidebox--container .wrapper {
+    padding: 0;
+    max-width: none;
+    width: 100%;
+}
+
+/* Главный Swiper контейнер */
+.swiper-banner-v2 {
+    width: 100%;
+    height: 60vh;
+    min-height: 400px;
+    max-height: 600px;
+    position: relative;
+}
+
+/* Swiper обертка слайдов */
+.swiper-banner-v2 .swiper-wrapper {
+    display: flex;
+}
+
+/* Отдельный слайд */
+.swiper-banner-v2 .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Изображения в слайдах */
+.swiper-banner-v2 .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    /* Высокое качество изображений */
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    image-rendering: pixelated;
+    -ms-interpolation-mode: nearest-neighbor;
+}
+
+/* Ссылки в слайдах */
+.swiper-banner-v2 .swiper-slide a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* ========================================
+   АДАПТИВНОСТЬ
+   ======================================== */
+
+/* Десктоп (1200px+) */
+@media (min-width: 1200px) {
+    .swiper-banner-v2 {
+        height: 70vh;
+        max-height: 800px;
+    }
+}
+
+/* Планшет (768px - 1199px) */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .swiper-banner-v2 {
+        height: 60vh;
+        min-height: 400px;
+        max-height: 720px;
+    }
+}
+
+/* Мобильный (480px - 767px) */
+@media (min-width: 480px) and (max-width: 767px) {
+    .swiper-banner-v2 {
+        height: 50vh;
+        min-height: 350px;
+        max-height: 400px;
+    }
+}
+
+/* Маленький экран (до 479px) */
+@media (max-width: 479px) {
+    .swiper-banner-v2 {
+        height: 40vh;
+        min-height: 300px;
+        max-height: 350px;
+    }
+}
+
+/* ========================================
+   АНИМАЦИИ И ЭФФЕКТЫ
+   ======================================== */
+
+/* Плавные переходы */
+.swiper-banner-v2 .swiper-slide {
+    transition: transform 0.3s ease;
+}
+
+/* Эффект наведения */
+.swiper-banner-v2 .swiper-slide:hover {
+    transform: scale(1.02);
+}
+
+/* Загрузка */
+.swiper-banner-v2.swiper-loading {
+    opacity: 0.5;
+}
+
+.swiper-banner-v2.swiper-loaded {
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+
+/* ========================================
+   CUBE ЭФФЕКТ (опционально)
+   ======================================== */
+.swiper-banner-v2.swiper-cube {
+    perspective: 1200px;
+}
+
+.swiper-banner-v2.swiper-cube .swiper-slide {
+    pointer-events: none;
+    backface-visibility: hidden;
+}
+
+.swiper-banner-v2.swiper-cube .swiper-slide-active,
+.swiper-banner-v2.swiper-cube .swiper-slide-next {
+    pointer-events: auto;
+}
+
+/* ========================================
+   НАВИГАЦИЯ (скрыта по умолчанию)
+   ======================================== */
+.swiper-banner-v2 .swiper-button-next,
+.swiper-banner-v2 .swiper-button-prev {
+    display: none;
+}
+
+.swiper-banner-v2 .swiper-pagination {
+    display: none;
+}
+
+/* Показывать навигацию при наведении на десктопе */
+@media (min-width: 1024px) {
+    .swiper-banner-v2:hover .swiper-button-next,
+    .swiper-banner-v2:hover .swiper-button-prev {
+        display: flex;
+    }
+}
+
+/* ========================================
+   ОПТИМИЗАЦИЯ ПРОИЗВОДИТЕЛЬНОСТИ
+   ======================================== */
+.swiper-banner-v2 {
+    contain: layout style paint;
+    will-change: transform;
+}
+
+.swiper-banner-v2 .swiper-slide {
+    contain: layout style paint;
+}
+
+/* GPU ускорение */
+.swiper-banner-v2 .swiper-wrapper {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+}

@@ -1,0 +1,212 @@
+/*AVM:: ШАПКА И ФУТЕР:: НАЧАЛО*/
+.main-header > .container{
+	max-width: 100%;
+	padding-left: 0;
+	padding-right: 0;
+}
+.main-header > .container .main-header__top{
+	padding-left: 15px;
+	padding-right: 15px;
+}
+.main-header > .container .main-header__top .main-header__logo{
+	margin-left: 8px;
+}
+.main-header > .container .main-header__top .search{
+	width: 400px;
+}
+.main-header__nav{
+	border-bottom: none;
+}
+
+
+@media (max-width: 1290px) {
+	.main-header__logo{
+		margin-bottom: 10px;
+	}
+	.main-header {
+		padding-top: 10px;
+	}
+}
+
+
+@media (max-width: 992px) {
+	.main-header > .container .main-header__top .search {
+		width: 100%;
+	}
+}
+
+
+.page.avm-page-center-content > .container{
+	max-width: 100%;
+}
+
+
+.main-footer .main-footer__top > .container{
+	max-width: 100%;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+/*AVM:: ШАПКА И ФУТЕР:: ОКОНЧАНИЕ*/
+
+
+.page.avm-page-center-content .feedback{
+	margin-left: -15px;
+	margin-right: -15px;
+}
+
+
+
+/*AVM:: ЛИПКАЯ ШАПКА:: НАЧАЛО*/
+header .main-header__nav.avm-header-fixed-desktop{
+	width: 100%!important;
+	max-width: 100%!important;
+}
+/*AVM:: ЛИПКАЯ ШАПКА:: ОКОНЧАНИЕ*/
+
+
+.news_inner{
+	padding: 0;
+}
+
+
+/*AVM:: СПИСОК ТОВАРОВ (МАКЕТ С ЛЕВОЙ КОЛОНКОЙ):: НАЧАЛО*/
+@media (min-width: 1291px) {
+	.page .block-content .content.avm-structure-right-content{
+		width: calc(100% - 370px);
+	}
+	.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item{
+		width: calc(100% / 4);
+	}
+	.product-catalog.avm-compact-group .avm-single-item{
+		width: calc(100% / 4);
+	}
+}
+
+
+@media (min-width: 1440px) {
+	.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item{
+		width: calc(100% / 5);
+	}
+	.product-catalog.avm-compact-group .avm-single-item{
+		width: calc(100% / 5);
+	}
+}
+/*AVM:: СПИСОК ТОВАРОВ (МАКЕТ С ЛЕВОЙ КОЛОНКОЙ):: ОКОНЧАНИЕ*/
+
+
+.avm-universal-container-padding-15px-470px.avm-no-padding-style{
+	padding: 0;
+}
+
+@media (max-width: 470px) {
+	.avm-universal-container-padding-15px-470px.avm-no-padding-style > h1,
+	.avm-universal-container-padding-15px-470px.avm-no-padding-style > form,
+	.avm-universal-container-padding-15px-470px.avm-no-padding-style > p{
+		padding: 0 15px 0 15px;
+	}
+}
+
+
+
+/*AVM:: ГЛАВНАЯ СТРАНИЦА:: НАЧАЛО*/
+.avm-slidebox--container .wrapper{
+	max-width: 100%;
+}
+.avm-slidebox--container .sb-slider {
+	max-width: 100% !important;
+}
+.sb-slider li > a{
+	display: block;
+}
+.sb-slider img{
+	width: 100%;
+}
+
+
+@media (min-width: 1640px) {
+	.advantages ul.avm-company-advantages--slider .slick-slide .avm-single-item{
+		max-width: 100%!important;
+	}
+	.advantages ul.avm-company-advantages--slider .slick-slide .avm-single-item{
+		min-height: 75px;
+	}
+}
+/*AVM:: ГЛАВНАЯ СТРАНИЦА:: ОКОНЧАНИЕ*/
+
+
+
+@media (min-width: 1290px) {
+	.new__list.avm-index-page-group{
+		margin-left: -15px;
+		margin-right: 15px;
+	}
+	.new__list.avm-index-page-group .product-item{
+		margin-right: 0;
+		padding-left: 15px;
+		padding-right: 15px;
+		width: calc(100% / 4);
+	}
+
+	.news__list.avm-index-page-news{
+		margin-left: -15px;
+		margin-right: 15px;
+	}
+	.news__list.avm-index-page-news .news__item{
+		margin-right: 0;
+		padding-left: 15px;
+		padding-right: 15px;
+		width: calc(100% / 3);
+		margin-bottom: 40px;
+	}
+	.news__list.avm-index-page-news .news__item:nth-child(n + 4){
+		margin-top: 0;
+	}
+
+
+	.banners-stock__item{
+		/*width: calc(100% / 3 - 90px);*/
+		margin-bottom: 20px;
+		/*border: solid 1px #0089c9;*/
+	}
+	.banners-stock__item:nth-child(3n) {
+		margin-right: 28px;
+	}
+	.banners-stock__item:nth-child(n + 4) {
+		margin-top: 0;
+	}
+}
+
+
+@media (min-width: 1291px) {
+	.top-sales.avm-wide-style h3{
+		padding-left: 32px;
+	}
+	.top-sales__list.avm-compact2{
+		/*margin-left: -15px;
+		margin-right: 15px;*/
+	}
+	.top-sales__list.avm-compact2 .avm-single-item2{
+		/*margin-right: 0;
+		padding-left: 15px;
+		padding-right: 15px;*/
+		width: calc(100% / 3);
+	}
+}
+
+
+
+/*AVM:: КАРТОЧКА ТОВАРА:: НАЧАЛО*/
+.product-card.avm-wide-style{
+	-webkit-box-pack: start;
+	-ms-flex-pack: initial;
+	justify-content: flex-start;
+}
+
+
+@media (min-width: 1291px) {
+	.product-card.avm-wide-style .product-card__right {
+		width: calc(100% - 545px);
+		padding-left: 20px;
+	}
+}
+/*AVM:: КАРТОЧКА ТОВАРА:: ОКОНЧАНИЕ*/

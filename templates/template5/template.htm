@@ -1,0 +1,21 @@
+<?php
+	//Виджеты главной страницы
+	$this->showSection('sectionIndexPage');
+?>
+
+
+<!--О МАГАЗИНЕ:: НАЧАЛО-->
+<div class="about-index clearfix avm-universal-container-padding-15px-470px">
+    <div class="about-index__head head-section">
+        <h2>О магазине</h2>
+        <a href="/company/">подробнее</a>
+    </div>
+	
+	<div class="about-index__content">
+		<?php
+			//Контент страницы
+			Core_Page::instance()->execute();
+		?>
+	</div>
+</div>
+<!--О МАГАЗИНЕ:: ОКОНЧАНИЕ-->

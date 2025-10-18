@@ -1,0 +1,215 @@
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СПИСКОВ ТОВАРОВ НА ГЛАВНОЙ:: НАЧАЛО*/
+.product-catalog.avm-compact.avm-index-page{
+	margin-left: -5px;
+	margin-right: -5px;
+}
+.product-catalog.avm-compact.avm-index-page .avm-single-item{
+	width: 25%;
+	padding-left: 5px;
+	padding-right: 5px;
+}
+.product-catalog.avm-compact.avm-index-page .avm-single-item .product-item__top{
+	padding-left: 0;
+	padding-right: 0;
+	margin-bottom: 10px;
+}
+.product-catalog.avm-compact.avm-index-page .avm-single-item .product-item__body{
+	padding-left: 0;
+	padding-right: 0;
+}
+.product-catalog.avm-compact.avm-index-page .avm-single-item .product-item__body .product-item__img-box{
+	min-height: inherit;
+	align-items: baseline;
+	height: max-content;
+}
+.product-catalog.avm-compact.avm-index-page .avm-single-item .product-item__body .product-item__img-box > a{
+	align-items: center;
+	display: flex;
+	align-self: center;
+	object-fit: cover;
+}
+.product-catalog.avm-compact.avm-index-page .avm-single-item .product-item__body .product-item__img-box .product-item__img{
+	align-items: center;
+	display: flex;
+	align-self: center;
+	object-fit: cover;
+}
+
+
+@media (max-width: 1290px) {
+	.product-catalog.avm-compact.avm-index-page .avm-single-item .product-item__body .product-item__text a{
+		font-size: 14px;
+	}
+}
+
+
+@media (max-width: 991px) {
+	.product-catalog.avm-compact.avm-index-page .avm-single-item{
+		width: calc(100% / 3);
+	}
+}
+
+
+@media (max-width: 768px) {
+	.product-catalog.avm-compact.avm-index-page .avm-single-item{
+		width: 50%;
+	}
+	.product-catalog.avm-compact.avm-index-page {
+		margin-left: -3px;
+		margin-right: -3px;
+	}
+	.product-catalog.avm-compact.avm-index-page .avm-single-item {
+		padding-left: 3px;
+		padding-right: 3px;
+	}
+}
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СПИСКОВ ТОВАРОВ НА ГЛАВНОЙ:: ОКОНЧАНИЕ*/
+
+
+
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СПИСКОВ ТОВАРОВ В КАТАЛОГЕ:: НАЧАЛО*/
+.product-catalog.avm-compact.avm-compact-catalog{
+	margin-left: -8px;
+	margin-right: -8px;
+}
+.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item{
+	width: calc(100% / 3);
+	margin-right: 0;
+	padding-left: 8px;
+	padding-right: 8px;
+}
+.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item .product-item__top{
+	padding-left: 0;
+	padding-right: 0;
+	margin-bottom: 10px;
+}
+.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item .product-item__body{
+	padding-left: 0;
+	padding-right: 0;
+
+}
+.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item .product-item__body .product-item__img-box{
+	min-height: inherit;
+	align-items: baseline;
+	height: max-content;
+}
+.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item .product-item__body .product-item__img-box > a{
+	align-items: center;
+	display: flex;
+	align-self: center;
+	object-fit: cover;
+}
+.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item .product-item__body .product-item__img-box .product-item__img{
+	align-items: center;
+	display: flex;
+	align-self: center;
+	object-fit: cover;
+}
+
+
+
+@media (max-width: 1290px) {
+	.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item .product-item__body .product-item__text a{
+		font-size: 14px;
+	}
+	.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item{
+		width: calc(100% / 4);
+	}
+}
+
+
+@media (max-width: 991px) {
+	.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item{
+		width: calc(100% / 3);
+	}
+}
+
+
+@media (max-width: 768px) {
+	.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item{
+		width: 50%;
+	}
+	.product-catalog.avm-compact.avm-compact-catalog {
+		margin-left: -5px;
+		margin-right: -5px;
+	}
+	.product-catalog.avm-compact.avm-compact-catalog > .avm-single-item {
+		padding-left: 5px;
+		padding-right: 5px;
+	}
+}
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СПИСКОВ ТОВАРОВ В КАТАЛОГЕ:: ОКОНЧАНИЕ*/
+
+
+
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СПИСКОВ ГРУПП (ПО 2 В РЯД НА МОБИЛЬНЫХ):: НАЧАЛО*/
+.product-catalog.avm-compact-group{
+	margin-left: -5px;
+	margin-right: -5px;
+	margin-top: 15px;
+}
+.product-catalog.avm-compact-group .avm-single-item{
+	width: calc(100% / 3);
+	margin-right: 0;
+	margin-top: 0!important;
+	padding-left: 5px;
+	padding-right: 5px;
+	margin-bottom: 10px;
+}
+.product-catalog.avm-compact-group .avm-single-item .product-item__top{
+	display: none;
+}
+.product-catalog.avm-compact-group > .avm-single-item .product-item__body{
+	padding-left: 0;
+	padding-right: 0;
+}
+.product-catalog.avm-compact-group > .avm-single-item .product-item__body .product-item__img-box{
+	min-height: inherit;
+	align-items: baseline;
+	height: max-content;
+}
+.product-catalog.avm-compact-group > .avm-single-item .product-item__body .product-item__img-box > a{
+	align-items: center;
+	display: flex;
+	align-self: center;
+	object-fit: cover;
+}
+.product-catalog.avm-compact-group > .avm-single-item .product-item__body .product-item__img-box .product-item__img{
+	align-items: center;
+	display: flex;
+	align-self: center;
+	object-fit: cover;
+}
+
+
+@media (max-width: 1290px) {
+	.product-catalog.avm-compact-group > .avm-single-item .product-item__body .product-item__text a{
+		font-size: 14px;
+	}
+	.product-catalog.avm-compact-group > .avm-single-item{
+		width: calc(100% / 4);
+	}
+}
+
+
+@media (max-width: 991px) {
+	.product-catalog.avm-compact-group > .avm-single-item{
+		width: calc(100% / 3);
+	}
+}
+
+
+@media (max-width: 768px) {
+	.product-catalog.avm-compact-group > .avm-single-item{
+		width: 50%;
+	}
+	.product-catalog.avm-compact-group {
+		margin-left: -3px;
+		margin-right: -3px;
+	}
+	.product-catalog.avm-compact-group > .avm-single-item {
+		padding-left: 3px;
+		padding-right: 3px;
+	}
+}
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СПИСКОВ ГРУПП (ПО 2 В РЯД НА МОБИЛЬНЫХ):: ОКОНЧАНИЕ*/

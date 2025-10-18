@@ -1,0 +1,252 @@
+"2025-10-11 14:36:03",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.constants' doesn't exist. Query: SHOW COLUMNS FROM `constants`
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/database.php:156 Core_DataBase_Pdo->query
+modules/core/orm.php:1316 Core_DataBase->getColumns
+modules/core/orm.php:1671 Core_ORM->_loadColumns
+modules/core/database/pdo.php:811 PDOStatement->fetch
+modules/core/database/pdo.php:725 Core_DataBase_Pdo->_currentObject
+modules/core/database/pdo.php:697 Core_DataBase_Pdo->_fetch
+modules/core/orm.php:544 Core_DataBase_Pdo->result
+modules/core/entity.php:621 Core_ORM->findAll
+modules/core/core.php:122 Core_Entity->findAll
+bootstrap.php:41 Core::init
+index.php:18 require_once",4,-,https://royaldoors.shop/shop/dveri/131/56/1665,34.76.247.174
+"2025-10-11 14:36:05",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.modules' doesn't exist. Query: SELECT 
+`modules`.* 
+FROM `modules` 
+WHERE  `modules`.`deleted` = 0 
+ORDER BY `modules`.`sorting` ASC
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/core/core.php:265 Core_Entity->findAll
+modules/core/core.php:150 Core::_loadModuleList
+bootstrap.php:41 Core::init
+index.php:18 require_once",4,-,https://royaldoors.shop/shop/dveri/131/56/1666,34.76.247.174
+"2025-10-11 14:36:07",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/1667,34.76.247.174
+"2025-10-11 14:36:09",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/1668,34.76.247.174
+"2025-10-11 14:36:10",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/1670,34.76.247.174
+"2025-10-11 14:36:12",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/1671,34.76.247.174
+"2025-10-11 14:36:13",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/1673,34.76.247.174
+"2025-10-11 14:36:15",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/1676,34.76.247.174
+"2025-10-11 14:36:16",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/1677,34.76.247.174
+"2025-10-11 14:36:18",,"Query error 42S02: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'u1558472_default.site_aliases' doesn't exist. Query: SELECT 
+`site_aliases`.* 
+FROM `site_aliases` 
+INNER JOIN `sites` ON `sites`.`id` = `site_aliases`.`site_id` 
+WHERE  `site_aliases`.`name` LIKE 'royaldoors.shop' AND `sites`.`deleted` = 0 AND `site_aliases`.`deleted` = 0 
+LIMIT 1
+modules/core/database/pdo.php:680 Core_Exception->__construct
+modules/core/querybuilder/statement.php:87 Core_DataBase_Pdo->query
+modules/core/orm.php:542 Core_QueryBuilder_Statement->execute
+modules/core/entity.php:621 Core_ORM->findAll
+modules/site/alias/model.php:275 Core_Entity->findAll
+index.php:81 Site_Alias_Model->findAlias",4,-,https://royaldoors.shop/shop/dveri/131/56/4292,34.76.247.174
+"2025-10-11 14:37:37",Daniyar,"Вход в систему управления",4,-,https://royaldoors.shop/admin/index.php,176.120.227.142
+"2025-10-11 14:37:39",Daniyar,"Доступ к модулю ""calendar"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/calendar/index.php?loadEvents,176.120.227.142
+"2025-10-11 14:56:48",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 14:56:54",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 14:57:03",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php?xsl_dir_id=106,176.120.227.142
+"2025-10-11 14:57:07",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php?xsl_dir_id=107,176.120.227.142
+"2025-10-11 14:57:08",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php?xsl_dir_id=106,176.120.227.142
+"2025-10-11 14:57:09",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php?xsl_dir_id=108,176.120.227.142
+"2025-10-11 14:57:10",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php?xsl_dir_id=106,176.120.227.142
+"2025-10-11 14:57:11",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 14:57:19",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 14:57:20",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 14:57:46",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php?hostcms[current]=1&hostcms[sortingfield]=85&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][0]=1,176.120.227.142
+"2025-10-11 14:57:46",Daniyar,"Действие ""Редактировать"" формы ""XSL-шаблоны""",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php?hostcms[current]=1&hostcms[sortingfield]=85&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][0]=1,176.120.227.142
+"2025-10-11 14:58:02",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 14:58:06",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 14:58:12",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 14:58:12",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 14:58:34",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?loadDocumentText&document_id=0,176.120.227.142
+"2025-10-11 14:59:40",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_dir_id=31,176.120.227.142
+"2025-10-11 14:59:40",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:00:03",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_dir_id=43,176.120.227.142
+"2025-10-11 15:00:03",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:00:10",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_dir_id=45,176.120.227.142
+"2025-10-11 15:00:10",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:01:15",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_dir_id=44,176.120.227.142
+"2025-10-11 15:01:15",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:01:22",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_dir_id=15,176.120.227.142
+"2025-10-11 15:01:22",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:01:30",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_dir_id=43,176.120.227.142
+"2025-10-11 15:01:30",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:04:29",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 15:04:31",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 15:04:35",Daniyar,"Доступ к модулю ""xsl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/xsl/index.php,176.120.227.142
+"2025-10-11 15:05:04",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php,176.120.227.142
+"2025-10-11 15:05:44",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php?lib_dir_id=31,176.120.227.142
+"2025-10-11 15:05:48",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php?lib_dir_id=31,176.120.227.142
+"2025-10-11 15:06:18",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php?lib_dir_id=32,176.120.227.142
+"2025-10-11 15:06:28",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php,176.120.227.142
+"2025-10-11 15:06:55",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php?lib_dir_id=31,176.120.227.142
+"2025-10-11 15:07:01",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php,176.120.227.142
+"2025-10-11 15:08:21",Daniyar,"Доступ к модулю ""tpl"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/tpl/index.php,176.120.227.142
+"2025-10-11 15:08:26",Daniyar,"Доступ к модулю ""template"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/template/index.php,176.120.227.142
+"2025-10-11 15:09:31",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php,176.120.227.142
+"2025-10-11 15:09:35",Daniyar,"Доступ к модулю ""lib"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/lib/index.php,176.120.227.142
+"2025-10-11 15:13:59",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php,176.120.227.142
+"2025-10-11 15:17:43",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:17:47",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:17:47",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:17:51",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?document_dir_id=2,176.120.227.142
+"2025-10-11 15:17:51",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?loadDocumentText&document_id=0,176.120.227.142
+"2025-10-11 15:18:56",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?document_dir_id=2,176.120.227.142
+"2025-10-11 15:18:56",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?loadDocumentText&document_id=0,176.120.227.142
+"2025-10-11 15:24:09",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:24:09",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:24:26",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:24:26",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:24:38",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?document_dir_id=0,176.120.227.142
+"2025-10-11 15:24:38",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?loadDocumentText&document_id=0,176.120.227.142
+"2025-10-11 15:24:43",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:24:43",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:25:53",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:25:54",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:25:59",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:25:59",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:27:08",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php,176.120.227.142
+"2025-10-11 15:27:10",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php,176.120.227.142
+"2025-10-11 15:27:45",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php?hostcms[current]=1&hostcms[sortingfield]=35&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][0]=1,176.120.227.142
+"2025-10-11 15:27:45",Daniyar,"Действие ""Редактировать"" формы ""Страницы""",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php?hostcms[current]=1&hostcms[sortingfield]=35&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][0]=1,176.120.227.142
+"2025-10-11 15:28:00",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php,176.120.227.142
+"2025-10-11 15:28:00",Daniyar,"Действие ""Удалить"" формы ""Страницы""",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php,176.120.227.142
+"2025-10-11 15:28:06",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php,176.120.227.142
+"2025-10-11 15:28:18",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php?hostcms[current]=1&hostcms[sortingfield]=35&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][22]=1,176.120.227.142
+"2025-10-11 15:28:18",Daniyar,"Действие ""Удалить"" формы ""Страницы""",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php?hostcms[current]=1&hostcms[sortingfield]=35&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][22]=1,176.120.227.142
+"2025-10-11 15:28:21",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php,176.120.227.142
+"2025-10-11 15:28:28",Daniyar,"Доступ к модулю ""document"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php?hostcms[current]=1&hostcms[sortingfield]=35&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][18]=1,176.120.227.142
+"2025-10-11 15:28:28",Daniyar,"Действие ""Редактировать"" формы ""Страницы""",1,royaldoors.shop,https://royaldoors.shop/admin/document/index.php?hostcms[current]=1&hostcms[sortingfield]=35&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][1][18]=1,176.120.227.142
+"2025-10-11 15:28:46",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:28:58",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:28:58",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:29:01",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?document_dir_id=2,176.120.227.142
+"2025-10-11 15:29:01",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?loadDocumentText&document_id=0,176.120.227.142
+"2025-10-11 15:29:05",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?loadDocumentText&document_id=21,176.120.227.142
+"2025-10-11 15:29:31",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:29:31",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:30:21",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:30:21",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:30:25",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:30:25",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:31:28",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:31:28",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:32:43",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:32:43",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:38:03",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:38:03",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:38:38",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:38:38",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:40:51",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:40:51",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:41:02",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:41:02",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:44:19",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:44:20",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:45:11",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:45:11",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:48:39",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 15:48:39",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 15:49:04",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 15:49:05",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 16:12:06",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php,176.120.227.142
+"2025-10-11 16:12:06",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?lib_id=0,176.120.227.142
+"2025-10-11 16:12:18",Daniyar,"Доступ к модулю ""structure"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 16:12:18",Daniyar,"Действие ""Редактировать"" формы ""Структура сайта""",1,royaldoors.shop,https://royaldoors.shop/admin/structure/index.php?hostcms[current]=1&hostcms[sortingfield]=337&hostcms[sortingdirection]=1&hostcms[window]=id_content&hostcms[filterId]=&hostcms[checked][0][46]=1,176.120.227.142
+"2025-10-11 16:18:20",Daniyar,"Доступ к модулю ""informationsystem"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/informationsystem/index.php,176.120.227.142
+"2025-10-11 16:18:21",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/index.php,176.120.227.142
+"2025-10-11 16:18:22",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?shop_id=1&shop_dir_id=0,176.120.227.142
+"2025-10-11 16:18:26",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:30",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2042]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:30",Daniyar,"Действие ""Изменение активности"" формы ""Интернет-магазин, товары и группы""",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2042]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:31",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2041]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:31",Daniyar,"Действие ""Изменение активности"" формы ""Интернет-магазин, товары и группы""",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2041]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:32",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2040]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:32",Daniyar,"Действие ""Изменение активности"" формы ""Интернет-магазин, товары и группы""",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2040]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:33",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2039]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:33",Daniyar,"Действие ""Изменение активности"" формы ""Интернет-магазин, товары и группы""",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2039]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:34",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2038]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:34",Daniyar,"Действие ""Изменение активности"" формы ""Интернет-магазин, товары и группы""",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2038]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:35",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2037]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:35",Daniyar,"Действие ""Изменение активности"" формы ""Интернет-магазин, товары и группы""",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?hostcms[checked][1][2037]=1&shop_id=1&shop_group_id=73,176.120.227.142
+"2025-10-11 16:18:37",Daniyar,"Доступ к модулю ""shop"" разрешен",1,royaldoors.shop,https://royaldoors.shop/admin/shop/item/index.php?shop_id=1&shop_group_id=73,176.120.227.142

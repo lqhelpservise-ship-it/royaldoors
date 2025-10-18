@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 40" width="128" height="40" role="img" aria-label="Mastercard">
+  <rect width="128" height="40" rx="6" fill="#ffffff"/>
+  <circle cx="56" cy="20" r="12" fill="#eb001b"/>
+  <circle cx="72" cy="20" r="12" fill="#f79e1b"/>
+</svg>

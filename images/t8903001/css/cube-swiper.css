@@ -1,0 +1,76 @@
+/* Cube Swiper стили */
+.cube-swiper-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 30px;
+    padding: 0;
+}
+
+.cube-swiper {
+    width: 100%;
+    height: 400px; /* Высота слайдера, можно настроить по необходимости */
+}
+
+.cube-swiper .swiper-slide {
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cube-swiper .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cube-swiper .swiper-slide a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Настройка пагинации */
+.cube-swiper .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: #0089c9;
+    opacity: 0.7;
+}
+
+.cube-swiper .swiper-pagination-bullet-active {
+    opacity: 1;
+    background: #0089c9;
+}
+
+/* Настройка кнопок навигации */
+.cube-swiper .swiper-button-next,
+.cube-swiper .swiper-button-prev {
+    color: #0089c9;
+}
+
+.cube-swiper .swiper-button-next:hover,
+.cube-swiper .swiper-button-prev:hover {
+    color: #006699;
+}
+
+/* Стили для тени куба */
+.swiper-cube-shadow {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* Медиа запросы для адаптивности */
+@media (max-width: 768px) {
+    .cube-swiper {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cube-swiper {
+        height: 200px;
+    }
+}

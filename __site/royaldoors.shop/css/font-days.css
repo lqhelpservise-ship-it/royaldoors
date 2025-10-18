@@ -1,0 +1,7 @@
+@font-face {
+	font-family: 'Days';
+	src: url('/__site/__common/fonts/days/days.eot') format('embedded-opentype'),  url('/__site/__common/fonts/days/days.woff') format('woff'), url('/__site/__common/fonts/days/days.ttf')  format('truetype'), url('/__site/__common/fonts/days/days.svg') format('svg');
+	font-weight: normal;
+	font-style: normal;
+	font-display: fallback;
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<title><?php Core_Page::instance()->showTitle()?></title>
+	<meta name="description" content="<?php Core_Page::instance()->showDescription()?>" />
+	<meta name="keywords" content="<?php Core_Page::instance()->showKeywords()?>" />
+	<meta name="yandex-verification" content="606328c5c4a0e114" />
+	
+	<!--<link rel="stylesheet" href="/__site/royaldoors.shop/css/font-days.css"/>-->
+	<link rel="stylesheet" href="/images/t8903001/css/normalize.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/slick.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/jquery.arcticmodal-0.3.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/jquery.nice-number.min.css"/>
+
+	<?php
+		//СТИЛИ ASMP
+		if (Core::moduleIsActive('asmp_filter')){
+			Core_Page::instance()
+				->css('/hostcmsfiles/asmp_filter/css/tooltipster.css')
+				->css('/hostcmsfiles/asmp_filter/css/ion.rangeSlider.min.css')
+				->css('/hostcmsfiles/asmp_filter/css/jquery.mCustomScrollbar.min.css')
+				->css('/hostcmsfiles/asmp_filter/css/filters737357698.css');
+		}
+	?>
+
+	<?php
+		//ПОДКЛЮЧЕНИЕ CSS
+		Core_Page::instance()->showCss();
+	?>
+	
+	<link rel="stylesheet" href="/images/t8903001/css/media.css"/>
+	
+	<!--Font Awesome-->
+	<!--<link rel="stylesheet" href="/__site/__common/fonts/font-awesome/font-awesome.min.css?v=100"/>-->
+	
+	<!--OWL-->
+	<link rel="stylesheet" href="/__site/__common/owl/owl.transitions.css"/>
+	<link rel="stylesheet" href="/__site/__common/owl/owl.carousel.css"/>
+	
+	<?php
+		//AVM:: ПРОСТОЙ Swiper без эффектов (для аварийного восстановления)
+		if(CURRENT_STRUCTURE_ID == 5){
+			?>
+			<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+			<style>
+			/* МИНИМАЛЬНЫЕ СТИЛИ ДЛЯ ВОССТАНОВЛЕНИЯ */
+			.avm-slidebox--container {
+				margin-bottom: 25px;
+				max-width: 1200px;
+				margin: 0 auto 25px auto;
+				border-radius: 8px;
+				box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+				overflow: hidden;
+			}
+			
+			.avm-slidebox--container .wrapper {
+				padding: 0;
+				max-width: none;
+				width: 100%;
+			}
+			
+			.avm-slidebox--container .swiper.rd-cube-swiper {
+				width: 100%;
+				height: 35vh;
+				min-height: 280px;
+				max-height: 420px;
+			}
+			
+			.avm-slidebox--container .swiper-slide {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+			
+			.avm-slidebox--container .swiper-slide img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				object-position: center;
+			}
+			
+			@media (max-width: 768px) {
+				.avm-slidebox--container {
+					margin: 0 10px 25px 10px;
+				}
+				
+				.avm-slidebox--container .swiper.rd-cube-swiper {
+					height: 25vh;
+					min-height: 200px;
+					max-height: 300px;
+				}
+			}
+			</style>
+			<?php
+		}
+	?>
+	
+	<!--AVM:: Дополнительные стили сайта-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-styles.css?v=373"/>
+	<!--AVM:: Корректировочные стили-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-correcting-styles.css?v=209"/>
+	<!--AVM:: Стили для главной страницы-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-index-page.css?v=260"/>
+	
+	<!-- jQuery -->
+	<script src="/images/t8903001/js/jquery-3.4.1.min.js"></script>
+	<!-- jQuery Nice Number -->
+	<script src="/images/t8903001/js/jquery.nice-number.min.js"></script>
+	
+	<!--OWL-->
+	<script src="/__site/__common/owl/owl.carousel.min.js"></script>
+	
+	<!--AVM:: Дополнительные скрипты сайта-->
+	<script src="/images/t8903001/js/avm-scripts.js?v=245"></script>
+	
+	<?php
+		//СКРИПТЫ ASMP
+		if (Core::moduleIsActive('asmp_filter')){
+			Core_Page::instance()
+				->js('/hostcmsfiles/asmp_filter/js/jquery.tooltipster.min.js')
+				->js('/hostcmsfiles/asmp_filter/js/ion.rangeSlider.min.js')
+				->js('/hostcmsfiles/asmp_filter/js/jquery.mCustomScrollbar.concat.min.js')
+				->js('/hostcmsfiles/asmp_filter/js/filters333494282.js');
+		}
+	?>
+	
+	<!--Google ReCaptcha v2-->
+	<script src="https://www.google.com/recaptcha/api.js"></script>
+	
+	<link rel="stylesheet" href="/__site/royaldoors.shop/css/avm-content-wide-correcting-styles.css?v=172"/>
+</head>
+
+<body>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(89606932, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true,
+        ecommerce:"dataLayer"
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/89606932" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+
+<!-- Helpful: детальная (прогресс + оглавление) -->
+<script src="/images/t8903001/js/helpful-detail.js?v=1.0.3" defer></script>
+<!-- /Yandex.Metrika counter -->
+
+<script>
+var myMobile = {
+    Android: function() {
+        return navigator.userAgent.match(/Android/i);
+    },
+    BlackBerry: function() {
+        return navigator.userAgent.match(/BlackBerry/i);
+    },
+    iOS: function() {
+        return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+    },
+    Opera: function() {
+        return navigator.userAgent.match(/Opera Mini/i);
+    },
+    Windows: function() {
+        return navigator.userAgent.match(/IEMobile/i);
+    },
+    any: function() {
+        return (myMobile.Android() || myMobile.BlackBerry() || myMobile.iOS() || myMobile.Opera() || myMobile.Windows());
+    }
+};
+
+if (myMobile.any()) {
+    document.addEventListener("DOMContentLoaded", function() {
+        document.querySelectorAll('.index-wrapper, .stock').forEach(function(el) {
+            el.style.display = "none";
+        });
+    });
+}
+</script>
+
+<?php Core_Page::instance()->showHead()?>
+
+<header class="main-header">
+	<div class="container">
+		<div class="main-header__top">
+			<a href="/" class="main-header__logo logo" title="УниверМаг">
+				<img class="logo__img" src="/images/t8903001/img/logo.png" width="230" height="50" alt="УниверМаг"/>
+			</a>
+			<div class="main-header__user-box">
+				<div class="main-header__search search">
+					<form class="search__form" action="/search/" method="GET">
+						<label class="visually-hidden" for="s">Поиск</label>
+						<input class="search__field" id="s" type="text" name="text" placeholder="Поиск по товарам">
+						<button class="search__button">
+							<span class="visually-hidden">Поиск</span>
+						</button>
+					</form>
+				</div>
+				<ul class="main-header__user user">
+					<li class="user__item">
+						<p class="user__item-text">
+							<a href="tel:84951907045">8 (495) 190 - 70 - 45</a><br>
+							<a data-fancybox data-type="ajax" data-src="/s/ajax_callback_form/" href="javascript:;">Обратный звонок</a>
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<?php Core_Page::instance()->showNav()?>
+	</div>
+</header>
+
+<div class="page avm-page-center-content">
+	<div class="container">
+		<?php Core_Page::instance()->showBody()?>
+	</div>
+</div>
+
+<?php Core_Page::instance()->showFooter()?>
+
+<!-- jQuery UI -->
+<script src="/images/t8903001/js/jquery-ui.min.js"></script>
+
+<!-- Slick Slider -->
+<script src="/images/t8903001/js/slick.js"></script>
+
+<!-- Arctic Modal -->
+<script src="/images/t8903001/js/jquery.arcticmodal-0.3.min.js"></script>
+
+<!-- Masked Input -->
+<script src="/images/t8903001/js/jquery.maskedinput.min.js"></script>
+
+<!-- Basic Init -->
+<script src="/images/t8903001/js/basic-init.js"></script>
+
+<!-- Fancybox -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+
+<?php
+	//AVM:: ПРОСТАЯ инициализация Swiper (аварийное восстановление)
+	if(CURRENT_STRUCTURE_ID == 5){
+		?>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+		<script>
+		// ПРОСТАЯ ИНИЦИАЛИЗАЦИЯ БЕЗ ЭФФЕКТОВ
+		document.addEventListener('DOMContentLoaded', function() {
+			setTimeout(function() {
+				if (window.Swiper && document.querySelector('.rd-cube-swiper')) {
+					try {
+						new Swiper('.rd-cube-swiper', {
+							effect: 'slide',
+							speed: 500,
+							autoplay: {
+								delay: 5000,
+								disableOnInteraction: false,
+							},
+							loop: true,
+							slidesPerView: 1,
+							spaceBetween: 0,
+							navigation: {
+								nextEl: '.swiper-button-next',
+								prevEl: '.swiper-button-prev',
+							},
+							pagination: {
+								el: '.swiper-pagination',
+								clickable: true,
+							}
+						});
+						console.log('✅ Простой Swiper восстановлен');
+					} catch (error) {
+						console.log('❌ Ошибка Swiper:', error);
+					}
+				}
+			}, 1000);
+		});
+		</script>
+		<script type="text/javascript" src="/images/t8903001/js/avm-index-page.js?v=112"></script>
+		<?php
+	}
+?>
+
+<?php Core_Page::instance()->showJs()?>
+
+</body>
+</html>

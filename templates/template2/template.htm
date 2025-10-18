@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+	<meta name="format-detection" content="telephone=no"/>
+	<title><?php Core_Page::instance()->showTitle()?></title>
+	<meta name="description" content="<?php Core_Page::instance()->showDescription()?>" />
+	<meta name="keywords" content="<?php Core_Page::instance()->showKeywords()?>" />
+	<meta name="yandex-verification" content="606328c5c4a0e114" />
+	
+	<!--<link rel="stylesheet" href="/__site/royaldoors.shop/css/font-days.css"/>-->
+	<link rel="stylesheet" href="/images/t8903001/css/normalize.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/slick.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/jquery.arcticmodal-0.3.css"/>
+	<link rel="stylesheet" href="/images/t8903001/css/jquery.nice-number.min.css"/>
+
+	<?php
+		//СТИЛИ ASMP
+		if (Core::moduleIsActive('asmp_filter')){
+			Core_Page::instance()
+				->css('/hostcmsfiles/asmp_filter/css/tooltipster.css')
+				->css('/hostcmsfiles/asmp_filter/css/ion.rangeSlider.min.css')
+				->css('/hostcmsfiles/asmp_filter/css/jquery.mCustomScrollbar.min.css')
+				->css('/hostcmsfiles/asmp_filter/css/filters737357698.css');
+		}
+	?>
+
+	<?php
+		//ПОДКЛЮЧЕНИЕ CSS
+		Core_Page::instance()->showCss();
+	?>
+	
+	<link rel="stylesheet" href="/images/t8903001/css/media.css"/>
+	
+	<!--Font Awesome-->
+	<!--<link rel="stylesheet" href="/__site/__common/fonts/font-awesome/font-awesome.min.css?v=100"/>-->
+	
+	<!--OWL-->
+	<link rel="stylesheet" href="/__site/__common/owl/owl.transitions.css"/>
+	<link rel="stylesheet" href="/__site/__common/owl/owl.carousel.css"/>
+	
+	
+	<?php
+		//AVM:: Для нового Swiper слайдера (ЗАМЕНЯЕТ Slidebox)
+		if(CURRENT_STRUCTURE_ID == 5){
+			?>
+			<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+			<link rel="stylesheet" href="/images/t8903001/css/rd-cube-3d-effects.css?v=2" />
+			<style>
+			/* АГРЕССИВНЫЕ СТИЛИ ДЛЯ ЗАПОЛНЕНИЯ СЛАЙДЕРА */
+			.avm-slidebox--container .swiper-slide img,
+			.swiper-slide img,
+			.rd-cube-swiper img,
+			.avm-slidebox--container img,
+			div[class*="swiper"] img {
+				object-fit: fill !important;
+				width: 100% !important;
+				height: 100% !important;
+				display: block !important;
+				max-width: none !important;
+				max-height: none !important;
+				min-width: 100% !important;
+				min-height: 100% !important;
+			}
+			</style>
+			<style>
+			/* КОМПАКТНЫЙ БАННЕР В КОНТЕЙНЕРЕ */
+			.avm-slidebox--container {
+				margin-bottom: 25px;
+				width: 100%;
+				max-width: 1200px;
+				margin-left: auto;
+				margin-right: auto;
+				position: relative;
+				overflow: hidden;
+				border-radius: 8px;
+				box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+			}
+			.avm-slidebox--container .wrapper {
+				padding: 0;
+				max-width: none;
+				width: 100%;
+			}
+			.avm-slidebox--container .swiper.rd-cube-swiper {
+				width: 100%;
+				height: 35vh;
+				min-height: 280px;
+				max-height: 420px;
+			}
+			.avm-slidebox--container .swiper-slide {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+			.avm-slidebox--container .swiper-slide img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				object-position: center;
+			}
+			
+			/* АДАПТИВНЫЕ РАЗМЕРЫ */
+			@media (max-width: 1200px) {
+				.avm-slidebox--container {
+					max-width: 95%;
+					margin-left: auto;
+					margin-right: auto;
+				}
+			}
+			
+			@media (max-width: 768px) {
+				.avm-slidebox--container {
+					max-width: 100%;
+					margin-left: 0;
+					margin-right: 0;
+					border-radius: 0;
+				}
+				.avm-slidebox--container .swiper.rd-cube-swiper {
+					height: 30vh;
+					min-height: 220px;
+					max-height: 300px;
+				}
+			}
+			
+			@media (max-width: 480px) {
+				.avm-slidebox--container .swiper.rd-cube-swiper {
+					height: 25vh;
+					min-height: 180px;
+					max-height: 250px;
+				}
+			}
+			
+			@media (min-width: 1200px) {
+				.avm-slidebox--container .swiper.rd-cube-swiper {
+					height: 40vh;
+					min-height: 320px;
+					max-height: 480px;
+				}
+			}
+			</style>
+			<?php
+		}
+	?>
+	
+	<!--AVM:: Дополнительные стили сайта-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-styles.css?v=373"/>
+	
+	<?php
+		//DEV
+		if(Core_Auth::logged() && Core_Array::getGet('test', '') == 's' && 1==2){
+			?>
+			<link rel="stylesheet" href="/__site/royaldoors.shop/css/tmp.css?v=123"/>
+			<?php
+		}
+	?>
+	
+	<!--AVM:: Корректировочные стили-->
+	<link rel="stylesheet" href="/images/t8903001/css/avm-correcting-styles.css?v=209"/>
+	<!--Стили для интеграции Т-Банк (кастомная кнопка - стили inline)-->
+	<!--Стили для интеграции Dolyami-->
+	<link rel="stylesheet" href="/images/t8903001/css/dolyami-custom-design.css"/>
+	
+	<?php
+		//AVM:: Стили для главной страницы
+		if(CURRENT_STRUCTURE_ID == 5){
+			?>
+			<link rel="stylesheet" href="/images/t8903001/css/avm-index-page.css?v=260"/>
+			<?php
+		}
+	?>
+	
+	
+	<!-- jQuery -->
+	<script src="/images/t8903001/js/jquery-3.4.1.min.js"></script>
+	
+	<!-- jQuery Nice Number -->
+	<script src="/images/t8903001/js/jquery.nice-number.min.js"></script>
+
+	<!--OWL-->
+	<script src="/__site/__common/owl/owl.carousel.min.js"></script>
+	
+	
+	
+	<!--AVM:: Дополнительные скрипты сайта-->
+	<script src="/images/t8903001/js/avm-scripts.js?v=245"></script>
+
+
+	<?php
+		if (Core::moduleIsActive('asmp_filter')){
+			?>
+			<script src="/hostcmsfiles/asmp_filter/js/jquery.tooltipster.min.js" type="text/javascript"></script>
+			<script src="/hostcmsfiles/asmp_filter/js/ion.rangeSlider.min.js" type="text/javascript"></script>
+			<script src="/hostcmsfiles/asmp_filter/js/jquery.mCustomScrollbar.concat.min.js" type="text/javascript"></script>
+			<script src="/hostcmsfiles/asmp_filter/js/filters333494282.js" type="text/javascript"></script>
+			<?php
+		}
+	?>
+	
+	<!--Google ReCaptcha v2-->
+	<script src="https://www.google.com/recaptcha/api.js"></script>
+
+	<!--T-Bank Credit Integration-->
+	<script src="https://forma.tbank.ru/static/onlineScript.js" defer></script>
+
+	<!--Dolyami Credit Integration-->
+	<script type="text/javascript">
+		var digiScript = document.createElement('script');
+		digiScript.src = '//aq.dolyame.ru/9738/client.js';
+		digiScript.defer = true;
+		digiScript.async = true;
+		document.head.appendChild(digiScript);
+	</script>
+
+	<link rel="stylesheet" href="/__site/royaldoors.shop/css/avm-content-wide-correcting-styles.css?v=172"/>
+</head>
+
+<body>
+	<!-- Yandex.Metrika counter -->
+	<script type="text/javascript" >
+		(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+			m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+		(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+	
+		ym(89606932, "init", {
+			clickmap:true,
+			trackLinks:true,
+			accurateTrackBounce:true,
+			webvisor:true,
+			ecommerce:"dataLayer"
+		});
+	</script>
+	<noscript><div><img src="https://mc.yandex.ru/watch/89606932" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+	<!-- Helpful: детальная (прогресс + оглавление) -->
+	<script src="/images/t8903001/js/helpful-detail.js?v=1.0.3" defer></script>
+	<!-- /Yandex.Metrika counter -->
+	
+
+<script>
+    var myMobile = {
+        Android: function() {
+            return navigator.userAgent.match(/Android/i);
+        },
+        BlackBerry: function() {
+            return navigator.userAgent.match(/BlackBerry/i);
+        },
+        iOS: function() {
+            return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+        },
+        Opera: function() {
+            return navigator.userAgent.match(/Opera Mini/i);
+        },
+        Windows: function() {
+            return navigator.userAgent.match(/IEMobile/i);
+        },
+        any: function() {
+            return (myMobile.Android() || 
+                    myMobile.BlackBerry() || 
+                    myMobile.iOS() || 
+                    myMobile.Opera() || 
+                    myMobile.Windows());
+        }
+    };
+
+    if (myMobile.any()) {
+        document.addEventListener("DOMContentLoaded", function() {
+            document.querySelectorAll('.index-wrapper, .stock').forEach(function(el) {
+                el.style.display = "none";
+            });
+        });
+    }
+</script>
+
+
+
+
+<?php
+#$oSwitcher = new Kad_Admin_Switcher();
+#$oSwitcher->execute();
+?>
+    <header class="main-header">
+        <div class="container">
+            <div class="main-header__top">
+                <a href="/" class="main-header__logo logo" title="УниверМаг">
+                    <img class="logo__img" src="/images/t8903001/img/logo.png" width="230" height="50" alt="УниверМаг"/>
+                </a>
+                
+                <div class="main-header__user-box">
+                    <div class="main-header__search search">
+                        <form class="search__form" action="/search/" method="GET">
+                            <label class="visually-hidden" for="s">Поиск</label>
+                            <input class="search__field" id="s" type="text" name="text" placeholder="Поиск по товарам">
+                            <button class="search__button">
+                                <span class="visually-hidden">Поиск</span>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <ul class="main-header__user user">
+<?php
+// Если модуль пользователей сайта доступен
+if (Core::moduleIsActive('siteuser')) { ?>
+ <li class="user__item">
+  <p class="user__item-text">
+<?php
+				if (is_null(Core_Entity::factory('Siteuser')->getCurrent()))
+				{
+					?>
+
+                       
+                          
+                                <a data-fancybox data-type="ajax" data-src="/users/?AjaxАuthorization" href="javascript:;">Личный кабинет</a><br/>
+                                <a href="/users/registration/">Регистрация</a>
+                          
+                       
+					<?php
+				}
+				else
+				{?>
+
+                                <a href="/users/">Личный кабинет</a><br>
+                                <a href="/users/?action=exit">Выход</a>
+
+<? } ?>
+</p></li>
+<? } 	?>
+
+
+
+                        <li class="user__item">
+                            <p class="user__item-text">
+                                <a href="tel:84951907045">8 (495) 190 - 70 - 45</a><br>
+
+								<?php
+									//Кнопка формы обратного звонка
+									if (Core::moduleIsActive('form')){
+										?>
+										<a data-fancybox data-type="ajax" data-src="/s/ajax_callback_form/" href="javascript:;">Обратный звонок</a>
+										<?php
+									}
+								?>
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <nav class="main-header__nav">
+                <button class="main-header__hamburger" type="button" title="Главное меню">
+                    <span>Меню</span>
+                </button>
+                
+                <button class="main-header__menu-close main-header__menu-close--on-overlay" type="button" aria-label="Закрыть меню"></button>
+                
+                <div class="main-header__menu">
+                    <div class="main-header__mobile-logo">
+                        <a class="logo" title="УниверМаг">
+                            <img class="logo__img" src="/images/t8903001/img/logo.png" width="230" height="50" alt="УниверМаг">
+                        </a>
+                        
+                        <button class="main-header__menu-close main-header__menu-close--on-menu" type="button" aria-label="Закрыть меню"></button>
+                    </div>
+                    
+					<?php
+						$Structure_Controller_Show = new Structure_Controller_Show(
+							Core_Entity::factory('Site', CURRENT_SITE));
+					
+						$Structure_Controller_Show->xsl(
+							Core_Entity::factory('Xsl')->getByName('ВерхнееМенюСайт2')
+						)
+						->menu(2)
+						->showShopGroups(TRUE)
+						->show()
+						;
+					?>
+                </div>
+                
+                <ul class="header-actions">
+					<?php
+					if (Core::moduleIsActive('shop')){
+						$Shop_Favorite_Controller_Show = new Shop_Favorite_Controller_Show(
+							Core_Entity::factory('Shop', 1)
+						);
+						
+						$Shop_Favorite_Controller_Show
+							->xsl(
+								Core_Entity::factory('Xsl')->getByName('avmМагазинИзбранноеКраткое')
+							)
+							->itemsPropertiesList(FALSE)
+							->show();
+					}
+					?>
+	                
+                    <li class="header-actions__item header-actions__item--basket"  id="little_cart">
+
+
+<?php
+if (Core::moduleIsActive('shop'))
+{
+// Краткая корзина
+$Shop_Cart_Controller_Show = new Shop_Cart_Controller_Show(
+Core_Entity::factory('Shop', 1)
+);
+$Shop_Cart_Controller_Show
+->xsl(
+Core_Entity::factory('Xsl')->getByName('МагазинКорзинаКраткаяСайт2')
+)
+->couponText(isset($_SESSION) ? Core_Array::get($_SESSION, 'coupon_text') : '')
+->show();
+}
+?>
+
+                       
+                    </li>
+                </ul>
+                <div class="drawer-backdrop"></div>
+            </nav>
+        </div>
+    </header>
+    
+    
+    <div class="page avm-page-center-content">
+        <div class="container">
+	        <?php
+		        if(CURRENT_STRUCTURE_ID != 5){
+			        //Строка навигации
+			        $Structure_Controller_Breadcrumbs = new Structure_Controller_Breadcrumbs(
+				        Core_Entity::factory('Site', CURRENT_SITE)
+			        );
+			
+			        $Structure_Controller_Breadcrumbs
+				        ->xsl(
+					        Core_Entity::factory('Xsl')->getByName('ХлебныеКрошкиСайт2')
+				        )
+				        ->show();
+		        }
+	        ?>
+            
+			<?php
+				//Макет 2-го уровня или контент страницы
+				Core_Page::instance()->execute();
+			?>
+	        
+            <div class="feedback">
+                <p><strong>Остались вопросы?</strong> Задайте их сейчас, позвонив по телефону<br> <a href="tel:84951907045">8 (495) 190 - 70 - 45</a> или через форму обратной связи</p>
+                
+                <!-- Контейнер для выравнивания элементов в строку -->
+                <div class="feedback-payment-row">
+                    <!-- Кнопка обратной связи -->
+                    <a href="/contacts/feedback/" class="feedback-btn">
+                        <span class="btn-label">Обратная связь</span>
+                    </a>
+                
+                    <!-- Блок оплаты -->
+                    <div class="payment-container">
+                    <!-- QR код -->
+                    <div class="payment-qr">
+                        <a href="https://qr.nspk.ru/BS1A000GETJU8O7P9Q2OJ92VH4PRLGD2?type=01&bank=100000000284&crc=4115" 
+                           target="_blank" rel="noopener" class="payment-qr-link">
+                            <img src="/images/t8903001/img/qr.jpg" alt="Оплата по QR (СБП)" width="200" height="200" loading="lazy" />
+                        </a>
+                        <div class="payment-qr-text">Оплата по QR (СБП)</div>
+                    </div>
+                    
+                    <!-- Логотипы платежных систем -->
+                    <div class="payment-logos">
+                        <img src="/images/t8903001/img/paykeeper.svg" alt="PayKeeper" height="36" loading="lazy" />
+                        <img src="/images/t8903001/img/visa.svg" alt="VISA" height="36" loading="lazy" />
+                        <img src="/images/t8903001/img/mastercard.svg" alt="Mastercard" height="36" loading="lazy" />
+                        <img src="/images/t8903001/img/mir.svg" alt="МИР" height="36" loading="lazy" />
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    <footer class="main-footer">
+        <div class="main-footer__top">
+            <div class="container">
+                <div class="main-footer__logo-box">
+                    <a class="main-footer__logo logo" title="УниверМаг">
+                        <img class="logo__img" src="/images/t8903001/img/logo.png" width="230" height="50" alt="УниверМаг">
+
+                    </a>
+                    <p class="main-footer__copyright main-footer__copyright--desktop">© 2005-<? echo date("Y"); ?>, «Royaldoors» </p>
+                    <a class="main-footer__agreement main-footer__agreement--desktop" href="/politics/">Договор публичной оферты  </a> 
+                </div>
+
+
+	<?php
+	$Structure_Controller_Show = new Structure_Controller_Show(
+		Core_Entity::factory('Site', CURRENT_SITE));
+
+	$Structure_Controller_Show->xsl(
+		Core_Entity::factory('Xsl')->getByName('НижнееМенюСайт2')
+	)
+	->menu(2)
+	->show();
+	?>
+
+
+                <ul class="main-footer__user user user--footer">
+
+
+<?php
+// Если модуль пользователей сайта доступен
+if (Core::moduleIsActive('siteuser')) { ?>
+ <li class="user__item">
+ <p class="user__item-text">
+<?php
+				if (is_null(Core_Entity::factory('Siteuser')->getCurrent()))
+				{
+					?>
+
+
+                                <a data-fancybox data-type="ajax" data-src="/users/?AjaxАuthorization" href="javascript:;">Личный кабинет</a><br/>
+                                <a href="/users/registration/">Регистрация</a>
+
+					<?php
+				}
+				else
+				{?>
+
+
+                                <a href="/users/">Личный кабинет</a><br>
+                                <a href="/users/registration/">Мои данные</a><br>
+                                <a href="/users/order/">Мои заказы</a><br>
+                                <a href="/users/?action=exit">Выход</a>
+   
+
+<? } ?>
+</p></li>
+<? } 	?>
+
+
+                   
+                   
+                
+                    <li class="user__item">     
+                        <p class="user__item-text">
+                            <a href="tel:84951907045">8 (495) 190 - 70 - 45</a><br>
+                            г.Москва <br>
+                            Походный проезд, 4<br>
+                            <a href="mailto:info@royaldoors.shop">info@royaldoors.shop</a>
+                        </p>
+                    </li>
+                </ul>
+                <p class="main-footer__copyright main-footer__copyright--mobile">© 2005-2023, «Royaldoors» </p>
+                <a class="main-footer__agreement main-footer__agreement--mobile" href="/politics/">Договор публичной оферты</a> 
+                
+            </div>
+        </div>
+    </footer>
+
+
+	<!-- jQuery UI -->
+	<script src="/images/t8903001/js/jquery-ui.min.js"></script>
+	<!-- Slick Slider -->
+	<script src="/images/t8903001/js/slick.js"></script>
+	<!-- Arctic Modal -->
+	<script src="/images/t8903001/js/jquery.arcticmodal-0.3.min.js"></script>
+	<!-- Masked Input -->
+	<script src="/images/t8903001/js/jquery.maskedinput.min.js"></script>
+	<!-- Basic Init -->
+	<script src="/images/t8903001/js/basic-init.js"></script>
+	<!-- Fancybox -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" />
+	<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+	<!-- Штатные файлы хостцмс -->
+	<script src="/images/t8903001/js/hostcms.js?v=127"></script>
+	<script src="/images/t8903001/js/main.js"></script>
+	
+	<!-- Код для табов -->
+	<script src="/images/t8903001/js/tabs.js"></script>
+	<!-- Код шаблона  -->
+	<script src="/images/t8903001/js/template.js?v=100"></script>
+	<!-- Интеграция Т-Банк - ЦВЕТА НАСТРОЕНЫ В ui-data, скрипт НЕ НУЖЕН! -->
+	<!-- Интеграция Dolyami -->
+	<script src="/images/t8903001/js/dolyami-integration.js"></script>
+	<!-- Комплекты с редактированием  -->
+	<script src="/images/t8903001/js/complect_edit.js"></script>
+
+	<?php
+		//AVM:: Для главной страницы - новый Swiper (ЗАМЕНЯЕТ Slicebox)
+		if(CURRENT_STRUCTURE_ID == 5){
+			?>
+			<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+			<!-- Swiper инициализация в отдельном файле -->
+			<script src="/images/t8903001/js/rd-coverflow-stable.js"></script>
+			<?php
+		}
+	?>
+	
+	<span id="toTop"></span>
+	<script src="/images/t8903001/js/banner_fix.js"></script>
+</body>
+</html>

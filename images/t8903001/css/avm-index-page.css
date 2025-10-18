@@ -1,0 +1,427 @@
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СЛАЙДЕРА ТОВАРОВ И ГРУПП:: НАЧАЛО*/
+.product-catalog.avm-compact.avm-index-page.avm-slider{
+
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item{
+
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item .product-item__body{
+
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item .product-item__body .product-item__text{
+	margin-bottom: 0;
+	height: 55px;
+	overflow: hidden;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item .product-item__body .product-item__text > a{
+
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item .product-item__body .product-item__price{
+	margin-top: 20px;
+	margin-bottom: 10px;
+}
+
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item.avm-shop-group{
+
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item .product-item__top .product-item__tag:empty{
+	visibility: hidden;
+	opacity: 0;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item.avm-shop-group .product-item__top{
+	visibility: hidden;
+	opacity: 0;
+}
+
+.product-catalog.avm-compact.avm-index-page.avm-slider .avm-single-item.avm-shop-item{
+
+}
+
+
+.product-catalog.avm-compact.avm-index-page.avm-slider.owl-carousel{
+	margin-left: 0;
+	margin-right: 0;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider.owl-carousel .avm-single-item{
+	width: 100%;
+	padding-left: 0;
+	padding-right: 0;
+	height: 100%;
+}
+
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-wrapper{
+	display: -webkit-box!important;
+	display: -ms-flexbox!important;
+	display: flex!important;
+	-ms-flex-wrap: wrap!important;
+	flex-wrap: wrap!important;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-wrapper-outer{
+	margin-left: -5px;
+	margin-right: -5px;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-item{
+	padding-left: 5px;
+	padding-right: 5px;
+
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: vertical;
+	-webkit-box-direction: normal;
+	-ms-flex-direction: column;
+	flex-direction: column;
+}
+
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-controls {
+	text-align: center;
+	top: auto;
+	width: 100%;
+	margin-top: 5px;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-controls .owl-pagination .owl-page{
+	display: inline-block;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-controls .owl-pagination .owl-page span{
+	background: none repeat scroll 0 0 #c1c1c1;
+	border: medium none;
+	border-radius: 50%;
+	display: block;
+	width: 20px;
+	height: 20px;
+	margin: 0 7px;
+	-webkit-transition: all 200ms ease-out 0s;
+	-moz-transition: all 200ms ease-out 0s;
+	-o-transition: all 200ms ease-out 0s;
+	transition: all 200ms ease-out 0s;
+	cursor: pointer;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-controls .owl-pagination .owl-page:hover span{
+	background: none repeat scroll 0 0 gray;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-controls .owl-pagination .owl-page.active span{
+	background: none repeat scroll 0 0 #3685c8!important;
+}
+
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-buttons {
+	display: block;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-buttons > div{
+	position: absolute;
+	z-index: 1;
+	top: 27%;
+	display: block;
+	width: 40px;
+	height: 55px;
+	padding: 10px;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 12px 20px;
+	cursor: pointer;
+	-webkit-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	opacity: 1;
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-buttons > div:hover{
+	/*background-color: lightblue;*/
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-buttons .owl-prev{
+	left: 10px;
+	background-image: url(/images/t8903001/img/angle-left.svg);
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-buttons .owl-next{
+	right: 10px;
+	background-image: url(/images/t8903001/img/angle-right.svg);
+}
+.product-catalog.avm-compact.avm-index-page.avm-slider .owl-buttons .icon{
+	display: none;
+}
+
+.avm-popular-slider--container .new__head{
+	margin-bottom: 5px;
+	padding-left: 0;
+	background-color: transparent;
+	border: none;
+}
+.avm-popular-slider--container .new__head h2{
+	color: black;
+	margin-left: 0;
+	margin-right: 0;
+}
+.avm-popular-slider--container .new__head:before{
+	display: none;
+}
+
+
+@media (max-width: 768px) {
+	.product-catalog.avm-compact.avm-index-page.avm-slider .owl-buttons > div{
+		width: 35px;
+		height: 50px;
+	}
+	.product-catalog.avm-compact.avm-index-page.avm-slider .owl-controls{
+		margin-top: 20px;
+	}
+	.avm-popular-slider--container .new__head {
+		padding: 0;
+	}
+	.avm-popular-slider--container .new__head h2{
+		padding-right: 5px;
+	}
+}
+/*AVM:: КОРРЕКТИРОВОЧНЫЕ СТИЛИ ДЛЯ СЛАЙДЕРА ТОВАРОВ И ГРУПП:: ОКОНЧАНИЕ*/
+
+
+
+/*AVM:: СЛАЙДЕР ПРЕИМУЩЕСТВ:: НАЧАЛО*/
+.advantages.avm-company-advantages--wrapper{
+	padding-top: 0;
+	padding-bottom: 0;
+	margin-bottom: 15px;
+	margin-top: 15px;
+	border: none;
+	text-align: center;
+}
+.advantages ul.avm-company-advantages--slider{
+	width: 100%;
+}
+.advantages ul.avm-company-advantages--slider .slick-list{
+	width: 100%;
+}
+.advantages ul.avm-company-advantages--slider .slick-track{
+
+}
+.advantages ul.avm-company-advantages--slider .slick-slide{
+
+}
+.advantages ul.avm-company-advantages--slider .slick-slide:not(:last-child){
+	/*border-right: 1px solid #dddddd;*/
+}
+.advantages ul.avm-company-advantages--slider .avm-single-item{
+	border: none;
+}
+.advantages ul.avm-company-advantages--slider .slick-slide .avm-single-item{
+	padding-right: 5px;
+	padding-top: 5px;
+	padding-bottom: 0;
+	min-height: 95px;
+	background-color: #d3d3d354;
+	width: calc(100% - 10px)!important;
+	border-radius: 4px;
+}
+.advantages ul.avm-company-advantages--slider .slick-slide .avm-single-item .avm-single-item-wrapper{
+
+}
+.advantages ul.avm-company-advantages--slider .slick-slide .avm-single-item .avm-left-column{
+
+}
+.advantages ul.avm-company-advantages--slider .slick-slide .avm-single-item .avm-right-column{
+
+}
+.advantages ul.avm-company-advantages--slider .avm-single-item:not(.avm-last-item){
+
+}
+.advantages ul.avm-company-advantages--slider .slick-slide:first-child .avm-single-item{
+
+}
+.advantages ul.avm-company-advantages--slider .slick-slide:not(:first-child) .avm-single-item{
+
+}
+.advantages ul.avm-company-advantages--slider .avm-single-item .avm-image-wrapper{
+	left: 10px;
+	top: 25px;
+}
+.advantages ul.avm-company-advantages--slider .avm-single-item .avm-image-wrapper > .avm-image{
+
+}
+.advantages ul.avm-company-advantages--slider .avm-single-item .avm-header{
+	color: black;
+	font-weight: bold;
+	font-size: 14px;
+	margin-bottom: 5px;
+	text-align: left;
+}
+.advantages ul.avm-company-advantages--slider .avm-single-item .avm-text{
+	text-align: left;
+}
+
+
+@media (max-width: 1290px) {
+	.advantages ul.avm-company-advantages--slider .slick-list{
+		/*width: inherit;*/
+	}
+	.advantages ul.avm-company-advantages--slider .slick-track{
+		/*width: inherit;*/
+	}
+	.advantages ul.avm-company-advantages--slider .slick-slide{
+		/*width: inherit;*/
+	}
+}
+
+
+@media (max-width: 991px) {
+
+}
+
+
+@media (max-width: 768px) {
+
+}
+/*AVM:: СЛАЙДЕР ПРЕИМУЩЕСТВ:: ОКОНЧАНИЕ*/
+
+
+
+.head-section{
+	border-color: transparent;
+}
+.banners-stock__link{
+	border-color: transparent;
+	transition: all .25s;
+}
+.banners-stock__link:hover{
+	/*border-color: #0089c9;*/
+	border-color: transparent;
+	box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.18);
+	-webkit-box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.18);
+}
+.product-item{
+	border-color: transparent;
+}
+
+
+
+/*AVM:: СЛАЙДЕР SLIDEBOX НА ГЛАВНОЙ:: НАЧАЛО*/
+.avm-slidebox--container{
+	margin-bottom: 25px;
+}
+.avm-slidebox--container .wrapper{
+	padding: 0 36px;
+}
+.avm-slidebox--container .sb-description h3 {
+	font-size: 20px;
+	text-shadow: 1px 1px 1px rgba(0,0,0,0.3);
+}
+
+.avm-slidebox--container .sb-description h3 a {
+	color: #4a3c27;
+	text-shadow: 0 1px 1px rgba(255,255,255,0.5);
+}
+
+.avm-slidebox--container .nav-arrows {
+	display: none;
+}
+
+.avm-slidebox--container .nav-arrows a {
+	width: 30px;
+	height: 30px;
+
+	/*background: #0089c9 url(/__site/__common/plugins/slicebox/images/nav.png) no-repeat top left;
+	position: absolute;
+	top: 50%;
+	left: 2px;
+	text-indent: -9000px;
+	cursor: pointer;
+	margin-top: -21px;
+	opacity: 0.9;
+	border-radius: 50%;
+	box-shadow: 0 1px 1px rgba(255,255,255,0.8);*/
+
+	position: absolute;
+	z-index: 1;
+	top: 50%;
+	display: block;
+	padding: 10px;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 12px 20px;
+	cursor: pointer;
+	-webkit-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+	opacity: 1;
+
+	box-shadow: none;
+	border: none;
+	border-radius: 0;
+	background-color: transparent;
+}
+
+.avm-slidebox--container .nav-arrows a:first-child{
+	/*left: auto;
+	right: 2px;
+	background-position: top right;*/
+}
+
+.avm-slidebox--container .nav-arrows a.avm-next{
+	background-image: url(/images/t8903001/img/angle-right.svg);
+
+	left: auto;
+	right: 2px;
+	/*background-position: top right;*/
+}
+.avm-slidebox--container .nav-arrows a.avm-prev{
+	background-image: url(/images/t8903001/img/angle-left.svg);
+}
+
+.avm-slidebox--container .nav-arrows a:hover {
+	opacity: 0.9;
+}
+
+.avm-slidebox--container .nav-dots {
+	text-align: center;
+	position: absolute;
+	bottom: -35px;
+	height: 30px;
+	width: 100%;
+	left: 0;
+	display: none;
+}
+
+.avm-slidebox--container .nav-dots span {
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	margin: 3px;
+	background: #0089c9;
+	cursor: pointer;
+	box-shadow:
+			0 1px 1px rgba(255,255,255,0.6),
+			inset 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.avm-slidebox--container .nav-dots span.nav-dot-current {
+	box-shadow: 0 1px 1px rgba(255, 255, 255, 0.6), inset 0 1px 1px rgba(0, 0, 0, 0.1), inset 0 0 0 3px #0089c9, inset 0 0 0 8px #fff;
+}
+
+
+.avm-slidebox--container .nav-options {
+	width: 70px;
+	height: 30px;
+	position: absolute;
+	right: 70px;
+	bottom: 0px;
+	display: none;
+}
+
+.avm-slidebox--container .nav-options span {
+	width: 30px;
+	height: 30px;
+	background: #cbbfae url(/__site/__common/plugins/slicebox/images/options.png) no-repeat top left;
+	text-indent: -9000px;
+	cursor: pointer;
+	opacity: 0.7;
+	display: inline-block;
+	border-radius: 50%;
+}
+
+.avm-slidebox--container .nav-options span:first-child{
+	background-position: -30px 0px;
+	margin-right: 3px;
+}
+
+.avm-slidebox--container .nav-options span:hover {
+	opacity: 1;
+}
+.avm-slidebox--container .sb-slider{
+	width: 100%;
+}
+/*AVM:: СЛАЙДЕР SLIDEBOX НА ГЛАВНОЙ:: ОКОНЧАНИЕ*/

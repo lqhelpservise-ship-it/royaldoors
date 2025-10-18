@@ -1,0 +1,292 @@
+<div class="block-content">
+	<!--ЛЕВАЯ КОЛОНКА:: НАЧАЛО-->
+	<aside class="sidebar avm-structure-left-sidebar">
+		<div class="avm-sidebar-widget avm-mobile-hide">
+			<?php
+				//Проверяем активен ли модуль расширенных фильтров
+				if (Core::moduleIsActive('asmp_filter')) { $object_name = "ASMP_Shop_Controller_Show"; } else { $object_name = "My_Shop_Controller_Show"; }
+				
+				
+				//Меню каталога в левой колонке
+				//Примечание: список корневых групп и подгрупп магазна
+				if (Core::moduleIsActive('shop')){
+					$Shop_Controller_Show = new Shop_Controller_Show(
+						Core_Entity::factory('Shop', 1)
+					);
+					
+					$Shop_Controller_Show
+						->xsl(
+							Core_Entity::factory('Xsl')->getByName('МагазинМенюСлеваСайт2')
+						)
+						->groupsMode('all')
+						->groupsProperties(TRUE)
+						->favorite(FALSE)
+						->viewed(FALSE)
+						->limit(0);
+	
+					if (is_object(Core_Page::instance()->object) && get_class(Core_Page::instance()->object) == $object_name){
+					   $Shop_Controller_Show->addEntity(
+						  Core::factory('Core_Xml_Entity')
+							 ->name('current_group_id')
+							 ->value(intval(Core_Page::instance()->object->group))
+					   );
+					}
+					
+					//DEV:: Флаг если авторизован как Админ
+					if (Core_Auth::logged() && Core_Array::getGet('test', '') == 'p'){
+						$Shop_Controller_Show
+							->addEntity(
+								Core::factory('Core_Xml_Entity')
+									->name('__is_admin')->value(1)
+							);
+					}
+	
+					//$Shop_Controller_Show->show();//AVM:: ОТКЛЮЧЕНО
+				}
+			?>
+		</div>
+		
+		
+		<?php
+			if(CURRENT_STRUCTURE_ID == 19){
+				?>
+				<div class="avm-sidebar-widget avm-mobile-visible avm-filter--container">
+					<!--Заголовок фильтра для мобильных-->
+					<div class="avm-filter-mobile-btn avm-prevent-hide-on-load">
+						<div class="avm-text">Фильтр и сортировка</div>
+					</div>
+					
+					<?php
+						//ФИЛЬТР:: Стандартный
+						//Примечание: отключен, используется ASMP
+						if (Core::moduleIsActive('shop') && isset(Core_Page::instance()->libParams['shopId'])  && CURRENT_STRUCTURE_ID == "19" && !Core::moduleIsActive('asmp_filter')){
+							$oShop = Core_Entity::factory('Shop', Core_Page::instance()->libParams['shopId']);
+							$Shop_Controller_Show = new My_Shop_Controller_Show($oShop);
+							$Shop_Controller_Show
+								->xsl(
+									Core_Entity::factory('Xsl')->getByName('МагазинФильтрСтандартныеФильтрыСайт2')
+								)
+								->groupsMode('tree')
+								->limit(0)
+								->itemsProperties(TRUE);
+							
+							if (is_object(Core_Page::instance()->object)
+								&& get_class(Core_Page::instance()->object) == 'My_Shop_Controller_Show'){
+								$Shop_Controller_Show->group(Core_Page::instance()->object->group);
+								$iCurrentShopGroup = Core_Page::instance()->object->group;
+							}
+							else{
+								$iCurrentShopGroup = 0;
+							}
+							
+							$price_from = intval(Core_Array::getGet('price_from'));
+							$price_to = intval(Core_Array::getGet('price_to'));
+							
+							if ($price_from){
+								$Shop_Controller_Show->addEntity(
+									Core::factory('Core_Xml_Entity')
+										->name('price_from')->value($price_from)
+								);
+								$Shop_Controller_Show->addCacheSignature('price_from=' . $price_from);
+							}
+							
+							if ($price_to){
+								$Shop_Controller_Show->addEntity(
+									Core::factory('Core_Xml_Entity')
+										->name('price_to')->value($price_to)
+								);
+								$Shop_Controller_Show->addCacheSignature('price_to=' . $price_to);
+							}
+							
+							//Sorting
+							if (Core_Array::getGet('sorting')){
+								$sorting = intval(Core_Array::getGet('sorting'));
+								$Shop_Controller_Show->addEntity(
+									Core::factory('Core_Xml_Entity')
+										->name('sorting')->value($sorting)
+								);
+								$Shop_Controller_Show->addCacheSignature('sorting=' . $sorting);
+							}
+							
+							//Producers
+							if (Core_Array::getGet('producer_id')){
+								$iProducerId = intval(Core_Array::getGet('producer_id'));
+								$Shop_Controller_Show->addEntity(
+									Core::factory('Core_Xml_Entity')
+										->name('producer_id')->value($iProducerId)
+								);
+								$Shop_Controller_Show->addCacheSignature('producer_id=' . $iProducerId);
+							}
+							
+							//Additional properties
+							$oShop_Item_Property_List = Core_Entity::factory('Shop_Item_Property_List', $oShop->id);
+							
+							$aProperties = $oShop_Item_Property_List->Properties->findAll();
+							
+							$aTmpProperties = array();
+							
+							foreach ($aProperties as $oProperty){
+								// Св-во может иметь несколько значений
+								$aPropertiesValue = Core_Array::getGet('property_' . $oProperty->id);
+								if ($aPropertiesValue)
+								{
+									!is_array($aPropertiesValue) && $aPropertiesValue = array($aPropertiesValue);
+									foreach ($aPropertiesValue as $sPropertyValue)
+									{
+										$aTmpProperties[] = array($oProperty, strval($sPropertyValue));
+									}
+								}
+								elseif (!is_null(Core_Array::getGet('property_' . $oProperty->id . '_from')))
+								{
+									$tmpFrom = Core_Array::getGet('property_' . $oProperty->id . '_from');
+									$tmpTo = Core_Array::getGet('property_' . $oProperty->id . '_to');
+									
+									!is_array($tmpFrom) && $tmpFrom = array($tmpFrom);
+									!is_array($tmpTo) && $tmpTo = array($tmpTo);
+									
+									// From ... to ...
+									foreach ($tmpFrom as $iKey => $sValue)
+									{
+										$to = Core_Array::get($tmpTo, $iKey);
+										
+										$aTmpProperties[] = array($oProperty, array(
+											'from' => $sValue != ''
+												? ($oProperty->type == 11 ? floatval($sValue) : intval($sValue))
+												: '',
+											'to' => $to != ''
+												? ($oProperty->type == 11 ? floatval($to) : intval($to))
+												: ''
+										));
+									}
+								}
+							}
+							
+							if (count($aTmpProperties)){
+								reset($aTmpProperties);
+								while(list(, list($oProperty, $propertyValue)) = each($aTmpProperties))
+								{
+									$tableName = $oProperty->createNewValue(0)->getTableName();
+									
+									$Shop_Controller_Show->shopItems()->queryBuilder()
+										->where('shop_item_properties.property_id', '=', $oProperty->id);
+									
+									if (!is_array($propertyValue))
+									{
+										$Shop_Controller_Show->addEntity(
+											Core::factory('Core_Xml_Entity')
+												->name('property_' . $oProperty->id)->value($propertyValue)
+										);
+										$Shop_Controller_Show->addCacheSignature("property{$oProperty->id}={$propertyValue}");
+									}
+									else
+									{
+										$from = trim(Core_Array::get($propertyValue, 'from'));
+										$to = trim(Core_Array::get($propertyValue, 'to'));
+										
+										$Shop_Controller_Show->addEntity(
+											Core::factory('Core_Xml_Entity')
+												->name('property_' . $oProperty->id . '_from')->value($from)
+										)->addEntity(
+											Core::factory('Core_Xml_Entity')
+												->name('property_' . $oProperty->id . '_to')->value($to)
+										);
+										
+										$Shop_Controller_Show
+											->addCacheSignature("property{$oProperty->id}_from={$from}")
+											->addCacheSignature("property{$oProperty->id}_to={$to}");
+									}
+								}
+							}
+							
+							$Shop_Controller_Show
+								->group($iCurrentShopGroup)
+								->addMinMaxPrice()
+								//->show()
+							;
+						}
+						
+						
+						//ФИЛЬТР:: ASMP
+						if (Core::moduleIsActive('asmp_filter') && CURRENT_STRUCTURE_ID == "19"){
+							$oCore_Page = Core_Page::instance();
+							$oCore_Response = $oCore_Page->response;
+							
+							if($oCore_Response->getStatus() == 200){
+								$object = $oCore_Page->object;
+								
+								$iObjCheck = is_object($object) && (get_class($object) == 'ASMP_Shop_Controller_Show' || get_parent_class($object) == 'ASMP_Shop_Controller_Show') && !$object->item;
+								
+								if ($iObjCheck/* && $object->group*/){
+									$Shop_Controller_Show = clone $object;
+									
+									$Shop_Controller_Show
+										->xsl(
+											Core_Entity::factory('Xsl')->getByName('МагазинФильтрСлева [ASMP filter]Сайт2')
+										)
+										->itemsPropertiesListFilter('filter')
+										->addMinMaxPrice()
+										//->addMinMaxMainProp()
+										->addProducers()
+										//->addSellers()
+										->calculateTotal(FALSE)
+										->viewed(FALSE)
+										->groupsMode('current'); // current - добавляет в XML только текущую группу
+									
+									//!$object->group && $Shop_Controller_Show->groupsMode('none');
+									
+									// Если в разделе акции передаем
+									if (Core_Array::get($object->patternParams, 'sales') == 'sales') {
+										$Shop_Controller_Show->addEntity(
+											Core::factory('Core_Xml_Entity')
+												->name('sales')->value('sales')
+										);
+									}
+									
+									$Shop_Controller_Show->show();
+								}
+							}
+						}
+					?>
+				</div>
+				<?php
+			}
+		?>
+ 
+
+		
+		<div class="avm-sidebar-widget avm-mobile-hide">
+			<?php
+				//Баннер в левой колонке
+				$Informationsystem_Controller_Show = new Informationsystem_Controller_Show(
+					Core_Entity::factory('Informationsystem', 5)
+				);
+				
+				$Informationsystem_Controller_Show
+					->xsl(Core_Entity::factory('Xsl')->getByName('БаннерСлеваПодМенюСайт2'))
+					->groupsMode('none')
+					->group(FALSE)
+					->itemsProperties(TRUE)
+					->limit(1);
+				
+				$Informationsystem_Controller_Show
+					->informationsystemItems()
+					->queryBuilder()
+					->clearOrderBy()
+					->orderBy('RAND()');
+				
+				$Informationsystem_Controller_Show->show();
+			?>
+		</div>
+	</aside>
+	<!--ЛЕВАЯ КОЛОНКА:: ОКОНЧАНИЕ-->
+	
+	
+	<!--ЦЕНТРАЛЬНАЯ КОЛОНКА:: НАЧАЛО-->
+	<div class="content avm-structure-right-content">
+		<?php
+			//Контент страницы
+			Core_Page::instance()->execute();
+		?>
+	</div>
+	<!--ЦЕНТРАЛЬНАЯ КОЛОНКА:: ОКОНЧАНИЕ-->
+</div>

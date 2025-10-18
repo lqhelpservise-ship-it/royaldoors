@@ -1,0 +1,59 @@
+.tooltipster-light {
+    border-radius: 5px;
+    background: #f55a3b;
+    color: #fff;
+}
+.tooltipster-light .tooltipster-content {
+    font-size: 11px;
+    line-height: 12px;
+    padding: 8px 10px;
+}
+.tooltipster-light .tooltipster-content a {color:#fff;}
+.tooltipster-base .tooltipster-content {
+    overflow: hidden;
+}
+label.filter_disabled {
+    opacity: .35;
+}
+option.filter_disabled {
+	text-decoration: line-through;
+}
+form[data-asmpfilter] .slider_container {
+	position: relative;
+	width: 100%;
+}
+form[data-asmpfilter] .slider_container .irs--round .irs-bar,
+form[data-asmpfilter] .slider_container .irs--round .irs-handle,
+form[data-asmpfilter] .slider_container .irs-line {
+	top:50%;
+	transform: translateY(-50%);
+}
+form[data-asmpfilter] .slider_container .irs {
+	height:30px;
+	margin-bottom: 10px;
+}
+form[data-asmpfilter] .slider_container .irs--round .irs-bar {
+    background-color: #f55a3b;
+}
+form[data-asmpfilter] .slider_container .irs--round .irs-handle {
+	border: 3px solid #f55a3b;
+	box-shadow: 0 1px 3px rgba(255,0,0,0.3);
+	width: 18px;
+    height: 18px;
+}
+form[data-asmpfilter] .mbScroll {
+	max-height:250px;
+	overflow: hidden;
+}
+form[data-asmpfilter] .filter-search {
+	padding-right: 10px;
+	margin-bottom: 5px;
+}
+.blur_block {
+    filter: blur(10px);
+}
+.page_hr {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 25px;
+}

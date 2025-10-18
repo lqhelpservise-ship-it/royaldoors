@@ -1,0 +1,15 @@
+<?php
+	//AVM:: Убрать отступы для разделов поиска и избранного
+	$sClassWide = '';//default
+	
+	if(in_array(CURRENT_STRUCTURE_ID, array(24, 18))){
+		$sClassWide = 'avm-no-padding-style';
+	}
+?>
+
+<div class="avm-page-content--container avm-universal-container-padding-15px-470px <?php echo $sClassWide;?>">
+	<?php
+		//Контент страницы
+		Core_Page::instance()->execute();
+	?>
+</div>
